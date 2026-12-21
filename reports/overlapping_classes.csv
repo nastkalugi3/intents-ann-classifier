@@ -1,0 +1,16 @@
+class_a,class_b,shared_texts,share
+loc_automationelectrometryinstitute,loc_chiminstitute,83,0.943
+loc_automationelectrometryinstitute,loc_histinstitute,79,0.908
+loc_automationelectrometryinstitute,loc_lawinstitute,81,0.92
+loc_automationelectrometryinstitute,loc_philologyinstitute,79,0.898
+loc_automationelectrometryinstitute,loc_termophysinstitute,82,0.932
+loc_chiminstitute,loc_histinstitute,84,0.966
+loc_chiminstitute,loc_lawinstitute,84,0.944
+loc_chiminstitute,loc_philologyinstitute,83,0.943
+loc_chiminstitute,loc_termophysinstitute,84,0.944
+loc_histinstitute,loc_lawinstitute,80,0.92
+loc_histinstitute,loc_philologyinstitute,80,0.92
+loc_histinstitute,loc_termophysinstitute,79,0.908
+loc_lawinstitute,loc_philologyinstitute,80,0.909
+loc_lawinstitute,loc_termophysinstitute,82,0.921
+loc_philologyinstitute,loc_termophysinstitute,80,0.909

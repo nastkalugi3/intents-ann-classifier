@@ -1,0 +1,884 @@
+text,label,pred,confidence,correct,seen,defective_class,n_words
+как получить справку,statement_general,statement_general,0.923763980506702,True,False,False,3
+мне нужна справка,statement_general,statement_general,0.991789324856338,True,True,False,3
+справка студента эф петь,conform,conform,0.9821696960774613,True,False,False,4
+справка студента фф оформлять,conform,conform,0.9806894247774592,True,False,False,4
+как мне заказать справка об обучении,conform,conform,0.872099389660866,True,False,False,6
+справка студента фит оформить,conform,conform,0.9907688033383258,True,False,False,4
+справка студента как мне заказать,conform,conform,0.9126018695289667,True,False,False,5
+справка об обучении получать,conform,conform,0.980485077126992,True,False,False,4
+справка студента ммф оформлять,conform,conform,0.9618278127658639,True,False,False,4
+справка о обучении как мне заказать,conform,conform,0.8829628661688047,True,False,False,6
+справка студента эф брать,conform,conform,0.9494008199392228,True,False,False,4
+получать справка студента фит,conform,conform,0.9979384705303653,True,False,False,4
+заказать справка студента ггф,conform,conform,0.9705403383994569,True,False,False,4
+взять справка студента фф,conform,conform,0.9908629189368563,True,False,False,4
+находится автор,smalltalk_creator,smalltalk_creator,0.9998672415548752,True,True,False,2
+автор расположен где,smalltalk_creator,smalltalk_creator,0.999769331624093,True,True,False,3
+находится созидатель,smalltalk_creator,smalltalk_creator,0.9999921524872556,True,True,False,2
+распологается где создатель,smalltalk_creator,smalltalk_creator,0.9975883909701492,True,False,False,3
+расположен где отец,smalltalk_creator,smalltalk_creator,0.9998898685904858,True,True,False,3
+до скорого.,smalltalk_bye,smalltalk_bye,0.47872546498150964,True,False,False,2
+"все, покедова",smalltalk_bye,smalltalk_bye,0.4442271327595645,True,False,False,2
+рад был с вами поболтать,smalltalk_bye,smalltalk_bye,0.9995162524752514,True,False,False,5
+"спасибо за приятное общение, до встречи.",smalltalk_bye,smalltalk_bye,0.9900854307854212,True,False,False,6
+пока бот,smalltalk_bye,smalltalk_bye,0.9899664405007007,True,False,False,2
+плата за общежитие распологается где,dorm_price,dorm_price,0.970462575271091,True,False,False,5
+стоимость общежития расположен где,dorm_price,dorm_price,0.9935083034423187,True,True,False,4
+цена общежития,dorm_price,dorm_price,0.9936137419661962,True,False,False,2
+оставил в комнате пропуск в шестерку что делать в этой ситуации,dormcard_lost,dormcard_lost,0.9716812721876084,True,False,False,11
+бот я потерял свой пропускной в общежитие номер шесть что мне делать спасибо,dormcard_lost,dormcard_lost,0.9885464035255493,True,False,False,13
+мой друг пропускной в свою общагу что делать в этой ситуации пожалуйста,dormcard_lost,dormcard_lost,0.9996645480299896,True,False,False,12
+интересный находится,events_define,events_define,0.9998854682242773,True,True,False,2
+событие находится,events_define,events_define,0.999795860905696,True,True,False,2
+стоять событие,events_define,events_define,0.9994308326493071,True,False,False,2
+как мне заказать помощь денежный,finassist,finassist,0.995236459671113,True,False,False,5
+где есть помощь денежный,finassist,finassist,0.999399243273849,True,False,False,4
+право на помощь материальный получать,finassist,finassist,1.0,True,False,False,5
+получать матпомощь,finassist,finassist,0.9996513948511163,True,False,False,2
+распологается где помощь денежный,finassist,finassist,0.9852024720617356,True,False,False,4
+матпомощь петь,finassist,finassist,0.9999344382795544,True,False,False,2
+право на помощь материальный как мне заказать,finassist,finassist,0.9977881361255053,True,False,False,7
+матпомощь оформить,finassist,finassist,0.9998523559096182,True,False,False,2
+матпомощь получить,finassist,finassist,0.999513975861611,True,False,False,2
+выплата социальная находится,finassist,finassist,0.989859463979092,True,True,False,3
+помощь денежный получить,finassist,finassist,0.9995453368808088,True,False,False,3
+балл экзаменационный улучшить,grade_improve,grade_improve,0.9998749862766546,True,False,False,3
+что мне нужно для того чтобы улучшить бал за зачет по физике плиз,grade_improve,grade_improve,0.9993882268659809,True,False,False,13
+как и когда можно улучшить отметку за зачет подскажи,grade_improve,grade_improve,0.9884280411386696,True,False,False,9
+как можно исправить оценку экзамен по экологии подскажи,grade_improve,grade_improve,0.9999492642016067,True,False,False,8
+оценка неправильная стоит в зачетке че делать,grade_mistake,grade_mistake,0.9993734256395719,True,False,False,7
+оценка неверная,grade_mistake,grade_mistake,0.9999877875852494,True,False,False,2
+как получить стипендию если у меня тройка,scholarship_general,scholarship_general,0.8281763101094303,True,False,False,7
+кто имеет право на стипендию пожалуйста,scholarship_general,scholarship_general,0.9826325864251653,True,False,False,6
+где есть диплом с отличием,diploma_red_def,diploma_red_def,0.9998872118481178,True,False,False,5
+диплом красный получать,diploma_red_def,diploma_red_def,0.9999551431434717,True,False,False,3
+получаться диплом красный,diploma_red_def,diploma_red_def,0.9998191722867374,True,False,False,3
+получать справка доходный,incomestat,incomestat,0.9983383567758245,True,False,False,3
+справка о доходах получаться,incomestat,incomestat,0.9887805704345617,True,False,False,4
+как мне заказать справка доходный,incomestat,incomestat,0.9892992893446421,True,False,False,5
+отыскать бухгалтер,loc_accounting,loc_accounting,0.9971355012293563,True,False,False,2
+как пройти бухгалтер,loc_accounting,loc_accounting,0.9961490758508986,True,False,False,3
+как пройти бухгалтерия,loc_accounting,loc_accounting,0.9943533303079617,True,False,False,3
+где поесть что-нибудь в главном корпусе пожалуйста,loc_cafeteria_new_building_general,loc_cafeteria_new_building_general,0.9819942792866021,True,False,False,7
+точку питания в корпусе новом,loc_cafeteria_new_building_general,loc_cafeteria_new_building_1_etage,0.4083296529746026,False,False,False,5
+где медклиника здесь,loc_clinic,loc_clinic,0.9991662309518801,True,False,False,3
+отыскать больничка,loc_clinic,loc_clinic,0.9912799487148847,True,False,False,2
+отыскать врач,loc_clinic,loc_clinic,0.9942080853517986,True,False,False,2
+как больница отыскать,loc_clinic,loc_clinic,0.9987884302273166,True,False,False,3
+как медклиника находится,loc_clinic,loc_clinic,1.0,True,False,False,3
+как находится клиника,loc_clinic,loc_clinic,0.9995942921853507,True,False,False,3
+найти больница,loc_clinic,loc_clinic,0.9978796265050858,True,False,False,2
+а где здесь секретариат,loc_dean_general,loc_dean_general,0.9259577440597093,True,False,False,4
+мне нужно найти декан,loc_dean_general,loc_dean_general,0.9555915566419376,True,False,False,4
+эф раскопать,loc_dean_ef,loc_dean_ef,0.9955214404806559,True,False,False,2
+деканат эф найти,loc_dean_ef,loc_dean_ef,0.9666862204452245,True,False,False,3
+деканат эф как пройти,loc_dean_ef,loc_dean_ef,0.9275534175922527,True,False,False,4
+эф где есть,loc_dean_ef,loc_dean_ef,0.9973711093206223,True,False,False,3
+распологается где деканат факультета экономики,loc_dean_ef,loc_dean_ef,0.9946763121415132,True,False,False,5
+эф находится,loc_dean_ef,loc_dean_ef,0.9981387435205605,True,True,False,2
+найти деканат факультета естественных наук,loc_dean_fen,loc_dean_fen,0.9725154247139403,True,False,False,5
+деканат факультета естественных наук где есть,loc_dean_fen,loc_dean_fen,0.981934595259016,True,False,False,6
+деканат фен раскопать,loc_dean_fen,loc_dean_fen,0.8981527961827785,True,False,False,3
+деканат фф где есть,loc_dean_ff,loc_dean_ff,0.95767606052737,True,False,False,4
+отыскать деканат фф,loc_dean_ff,loc_dean_ff,0.8452175555577235,True,False,False,3
+отыскать деканат физического факультета,loc_dean_ff,loc_dean_ff,0.9299299794497513,True,False,False,4
+деканат факультета информационных технологий раскопать,loc_dean_fit,loc_dean_fit,0.9100593815272099,True,False,False,5
+где есть деканат фит,loc_dean_fit,loc_dean_fit,0.9941810155206076,True,False,False,4
+расположен где деканат фит,loc_dean_fit,loc_dean_fit,0.993218386944322,True,True,False,4
+отыскать деканат ггф,loc_dean_ggf,loc_dean_ggf,0.9254453290870107,True,False,False,3
+деканат геолого геофизического факультета,loc_dean_ggf,loc_dean_ggf,0.9853034809741579,True,True,False,4
+отыскать деканат геолого геофизического факультета,loc_dean_ggf,loc_dean_ggf,0.9510655897589662,True,False,False,5
+распологается где деканат геолого геофизического факультета,loc_dean_ggf,loc_dean_ggf,0.9854841728034957,True,False,False,6
+деканат ги раскопать,loc_dean_hi,loc_dean_hi,0.861117669436539,True,False,False,3
+находится деканат ги,loc_dean_hi,loc_dean_hi,0.9969816239666577,True,True,False,3
+ги обнаружить,loc_dean_hi,loc_dean_hi,0.9996629579854011,True,False,False,2
+находится ги,loc_dean_hi,loc_dean_hi,0.9997560918178917,True,True,False,2
+найти деканат института медицины и психологии,loc_dean_med,loc_dean_med,0.9931044581056242,True,False,False,6
+деканат факультета медицины и психологии найти,loc_dean_med,loc_dean_med,0.9960746900894845,True,False,False,6
+распологается где деканат факультета медицины и психологии,loc_dean_med,loc_dean_med,0.9950483939063319,True,False,False,7
+деканат института медицины и психологии расположен где,loc_dean_med,loc_dean_med,0.9962779165051419,True,True,False,7
+деканат ифп деканат ифп раскопать,loc_dean_ph,loc_dean_ph,0.8408415884444362,True,False,False,5
+обнаружить деканат института философии и права,loc_dean_ph,loc_dean_ph,0.9826911597498192,True,False,False,6
+деканат ифп разыскать,loc_dean_ph,loc_dean_ph,0.925483062744335,True,False,False,3
+общага раскопать,loc_dorm,loc_dorm,0.9919669287145696,True,False,False,2
+общаг найти,loc_dorm,loc_dorm,0.9998758164240428,True,False,False,2
+где есть общежитие,loc_dorm,loc_dorm,0.958386227944394,True,False,False,3
+общага находится,loc_dorm,loc_dorm,0.9996150117229128,True,True,False,2
+где есть общага,loc_dorm,loc_dorm,0.999223775433391,True,False,False,3
+зал спортивный отыскать,loc_gym,loc_gym,1.0,True,False,False,3
+распологается где спортивный,loc_gym,loc_gym,0.9973716498619283,True,False,False,3
+спортзал распологается где,loc_gym,loc_gym,0.9997742068570257,True,False,False,3
+спортзал находится,loc_gym,loc_gym,0.9999910431976584,True,True,False,2
+найти спортивный,loc_gym,loc_gym,1.0,True,False,False,2
+спортик где есть,loc_gym,loc_gym,1.0,True,False,False,3
+расположен где библиотечка,loc_library,loc_library,0.9994982985634272,True,True,False,3
+библиотечка отыскать,loc_library,loc_library,0.9959479755488,True,False,False,2
+библиотека раскопать,loc_library,loc_library,0.9600043353792171,True,False,False,2
+заказать книженция,loc_library,loc_library,0.9998430406559182,True,False,False,2
+библиотека пройти,loc_library,loc_library,0.9869514432608998,True,False,False,2
+где есть библиотека,loc_library,loc_library,0.9797656361915221,True,False,False,3
+заказать книжка,loc_library,loc_library,0.9982747239285397,True,False,False,2
+находится институт математики вычислительной,loc_compcenter,loc_compcenter,0.963409693173716,True,True,False,4
+пройти институт математики вычислительной,loc_compcenter,loc_compcenter,0.9503859856681766,True,False,False,4
+как пройти институт математики вычислительной,loc_compcenter,loc_compcenter,0.9029975788806234,True,False,False,5
+обнаружить институт математики вычислительной,loc_compcenter,loc_compcenter,0.8311423874530375,True,False,False,4
+институт геофизика математическая находится,loc_compcenter,loc_compcenter,0.9948521458332514,True,True,False,4
+ехать центр информационных и вычислительных технологий,loc_compcenter,loc_compcenter,0.9996883536626814,True,False,False,6
+будкер пройти,loc_nuclphysinstitute,loc_nuclphysinstitute,0.9997139384494521,True,False,False,2
+будкер найти,loc_nuclphysinstitute,loc_nuclphysinstitute,0.9999731104005344,True,False,False,2
+будкер находится,loc_nuclphysinstitute,loc_nuclphysinstitute,0.9999854727888109,True,True,False,2
+институт физики ядерной попасть,loc_nuclphysinstitute,loc_nuclphysinstitute,0.9909419501104721,True,False,False,4
+разыскать институт физики ядерной,loc_nuclphysinstitute,loc_nuclphysinstitute,0.980548596963365,True,False,False,4
+институт цитологии и генетики со ран находится,loc_cytologygeneticsinstitute,loc_cytologygeneticsinstitute,0.9964604182652799,True,True,False,7
+найти институт цитологии и генетики со ран,loc_cytologygeneticsinstitute,loc_cytologygeneticsinstitute,0.9916233051031965,True,False,False,7
+институт геологии находится институт геологии и минералогии со ран,loc_geologymineralogyinstitute,loc_geologymineralogyinstitute,0.9991042013956052,True,False,False,9
+где есть институт геологии,loc_geologymineralogyinstitute,loc_geologymineralogyinstitute,0.9983806873315211,True,False,False,4
+институт минералогии находится,loc_geologymineralogyinstitute,loc_geologymineralogyinstitute,0.9999457681600612,True,True,False,3
+институт минералогии раскопать,loc_geologymineralogyinstitute,loc_geologymineralogyinstitute,0.9731628919589684,True,False,False,3
+институт геологии и минералогии со ран доехать,loc_geologymineralogyinstitute,loc_geologymineralogyinstitute,0.9758134912335196,True,False,False,7
+институт геологии и минералогии со ран как пройти,loc_geologymineralogyinstitute,loc_geologymineralogyinstitute,0.9718848890028343,True,False,False,8
+идти институт электрометрии,loc_automationelectrometryinstitute,loc_philologyinstitute,0.21346721623458903,False,True,True,3
+институт электрометрии ехать институт автоматики,loc_automationelectrometryinstitute,loc_chiminstitute,0.29276869111222864,False,False,True,5
+доехать институт автоматики и электрометрии со ран,loc_automationelectrometryinstitute,loc_histinstitute,0.1819136804985946,False,True,True,7
+институт электрометрии идти,loc_automationelectrometryinstitute,loc_philologyinstitute,0.2073318788201832,False,True,True,3
+институт электрометрии,loc_automationelectrometryinstitute,loc_chiminstitute,0.19833458342763835,False,True,True,2
+попасть институт электрометрии,loc_automationelectrometryinstitute,loc_philologyinstitute,0.22967911110083875,False,True,True,3
+институт автоматики находится,loc_automationelectrometryinstitute,loc_automationelectrometryinstitute,0.17079317345620068,True,True,True,3
+найти институт электрометрии,loc_histinstitute,loc_automationelectrometryinstitute,0.19574297912866437,False,True,True,3
+институт электрометрии попасть,loc_histinstitute,loc_philologyinstitute,0.2312300330064624,False,True,True,3
+институт электрометрии как пройти,loc_histinstitute,loc_philologyinstitute,0.18934420240511662,False,True,True,4
+институт электрометрии где есть,loc_histinstitute,loc_chiminstitute,0.1949537401529689,False,True,True,4
+институт электрометрии раскопать,loc_histinstitute,loc_automationelectrometryinstitute,0.18366121728255283,False,True,True,3
+пройти институт электрометрии,loc_histinstitute,loc_philologyinstitute,0.19345152283601266,False,True,True,3
+раскопать институт автоматики,loc_philologyinstitute,loc_chiminstitute,0.18456370078018838,False,True,True,3
+находится институт электрометрии,loc_philologyinstitute,loc_chiminstitute,0.18013419383837453,False,True,True,3
+институт электрометрии найти,loc_philologyinstitute,loc_chiminstitute,0.2000843085967712,False,True,True,3
+институт автоматики и электрометрии со ран как пройти,loc_philologyinstitute,loc_automationelectrometryinstitute,0.19408842399592297,False,True,True,8
+институт электрометрии где есть,loc_philologyinstitute,loc_chiminstitute,0.1949537401529689,False,True,True,4
+институт автоматики идти,loc_philologyinstitute,loc_chiminstitute,0.18322074093789434,False,True,True,3
+распологается где институт автоматики и электрометрии со ран,loc_philologyinstitute,loc_chiminstitute,0.18224641148815587,False,True,True,8
+распологается где институт электрометрии,loc_lawinstitute,loc_chiminstitute,0.1881740935626412,False,True,True,4
+ехать институт автоматики,loc_lawinstitute,loc_chiminstitute,0.19994206381283922,False,True,True,3
+отыскать институт автоматики и электрометрии со ран,loc_lawinstitute,loc_philologyinstitute,0.184410868880422,False,True,True,7
+институт автоматики и электрометрии со ран находится,loc_lawinstitute,loc_automationelectrometryinstitute,0.17118001539881697,False,True,True,7
+институт электрометрии где есть,loc_lawinstitute,loc_chiminstitute,0.1949537401529689,False,True,True,4
+попасть институт электрометрии,loc_lawinstitute,loc_philologyinstitute,0.22967911110083875,False,True,True,3
+институт автоматики и электрометрии со ран расположен где,loc_lawinstitute,loc_philologyinstitute,0.18170831046249156,False,True,True,8
+находится институт автоматики и электрометрии со ран,loc_chiminstitute,loc_chiminstitute,0.16911160987767346,True,True,True,7
+пройти институт автоматики и электрометрии со ран,loc_chiminstitute,loc_automationelectrometryinstitute,0.18861105282717677,False,True,True,7
+институт автоматики и электрометрии со ран отыскать,loc_chiminstitute,loc_automationelectrometryinstitute,0.18247490773086,False,True,True,7
+институт электрометрии расположен где,loc_chiminstitute,loc_chiminstitute,0.1790220143533578,True,True,True,4
+институт автоматики расположен где,loc_chiminstitute,loc_automationelectrometryinstitute,0.19358373230410084,False,True,True,4
+расположен где институт автоматики,loc_chiminstitute,loc_automationelectrometryinstitute,0.1812859729921835,False,True,True,4
+идти институт электрометрии,loc_termophysinstitute,loc_philologyinstitute,0.21346721623458903,False,True,True,3
+расположен где институт автоматики,loc_termophysinstitute,loc_automationelectrometryinstitute,0.1812859729921835,False,True,True,4
+институт электрометрии найти,loc_termophysinstitute,loc_chiminstitute,0.2000843085967712,False,True,True,3
+как пройти институт автоматики и электрометрии со ран,loc_termophysinstitute,loc_automationelectrometryinstitute,0.19285326646689513,False,True,True,8
+институт автоматики находится,loc_termophysinstitute,loc_automationelectrometryinstitute,0.17079317345620068,False,True,True,3
+институт автоматики и электрометрии со ран идти,loc_termophysinstitute,loc_histinstitute,0.18184109756911215,False,True,True,7
+институт автоматики разыскать,loc_termophysinstitute,loc_chiminstitute,0.19081422707901927,False,True,True,3
+тц доехать,loc_torgovy_center,loc_torgovy_center,0.9993264838623139,True,False,False,2
+как пройти к центру торговому,loc_torgovy_center,loc_torgovy_center,0.9969802605641954,True,False,False,5
+центр торговый находится где,loc_torgovy_center,loc_torgovy_center,0.9998781625766807,True,False,False,4
+распологается где тц,loc_torgovy_center,loc_torgovy_center,0.9504063358861058,True,False,False,3
+школа математический пройти,loc_math_school,loc_math_school,0.9946239849876635,True,False,False,3
+школа математический отыскать,loc_math_school,loc_math_school,0.9832634356450072,True,False,False,3
+школа математический доехать,loc_math_school,loc_math_school,0.9876570532796022,True,False,False,3
+найти фмш,loc_math_school,loc_math_school,0.9982096352228307,True,False,False,2
+школа математический,loc_math_school,loc_math_school,0.9873264212935327,True,False,False,2
+касса нгу попасть,loc_cashbox,loc_cashbox,1.0,True,False,False,3
+отыскать касса,loc_cashbox,loc_cashbox,0.9957607182961173,True,False,False,2
+касса расположен где,loc_cashbox,loc_cashbox,0.9999287983925844,True,True,False,3
+касса нгу,loc_cashbox,loc_cashbox,1.0,True,False,False,2
+касса пройти,loc_cashbox,loc_cashbox,0.9978497343258615,True,False,False,2
+идти касса в нгу,loc_cashbox,loc_cashbox,1.0,True,False,False,4
+как дойти до новое здание нгу плиз,loc_newcorpus,loc_newcorpus,0.86011655631231,True,False,False,7
+покажи мне новое здание нгу пожалуйста,loc_newcorpus,loc_newcorpus,0.9429845510318069,True,False,False,6
+а где тут корпус новый подскажи,loc_newcorpus,loc_newcorpus,0.994296528628331,True,False,False,6
+найти корпус административный,loc_newcorpus,loc_newcorpus,0.9976371923196763,True,False,False,3
+раскопать корпус административный,loc_newcorpus,loc_newcorpus,0.9752337714595607,True,False,False,3
+распологается где корпус главный,loc_newcorpus,loc_newcorpus,0.9800261738363378,True,False,False,4
+корпус новый обнаружить,loc_newcorpus,loc_newcorpus,0.9979642405707668,True,False,False,3
+стол военный расположен где,loc_nsu_commisariat_office,loc_nsu_commisariat_office,0.9959398836856933,True,True,False,4
+распологается где стол военноучетный,loc_nsu_commisariat_office,loc_nsu_commisariat_office,0.9975941361497632,True,False,False,4
+где есть стол военный,loc_nsu_commisariat_office,loc_nsu_commisariat_office,0.9956061538936251,True,False,False,4
+стол военный разыскать,loc_nsu_commisariat_office,loc_nsu_commisariat_office,0.998116547932232,True,False,False,3
+старый корпус плз,loc_oldcorpus,loc_oldcorpus,0.866458565705271,True,False,False,3
+как дойти до старое здание нгу пожалуйста,loc_oldcorpus,loc_oldcorpus,0.8424386146987196,True,False,False,7
+расположен где корпус старый,loc_oldcorpus,loc_oldcorpus,0.9169266691014988,True,True,False,4
+стол паспортный обнаружить,loc_passport_office,loc_passport_office,0.9966894806799308,True,False,False,3
+требоваться лекарства,loc_pharm,loc_pharm,0.9999165376799993,True,False,False,2
+аптека находится,loc_pharm,loc_pharm,0.9990275066651357,True,True,False,2
+аптекарь расположен где,loc_pharm,loc_pharm,0.999865371145051,True,True,False,3
+аптека где есть,loc_pharm,loc_pharm,0.9996926716847904,True,False,False,3
+разыскать аптека,loc_pharm,loc_pharm,0.9976877408821749,True,False,False,2
+аптечка,loc_pharm,loc_pharm,0.9984810329114732,True,False,False,1
+отксерить документ,loc_print_docs,loc_print_docs,0.999842226572707,True,False,False,2
+документ распечатать,loc_print_docs,loc_print_docs,0.9981043478751959,True,False,False,2
+доброволец где распологается,volunteer_become,volunteer_become,0.9994790148342292,True,False,False,3
+расположен где волонтерский центр,volunteer_become,volunteer_become,0.9924225008840162,True,False,False,4
+встреча объединения студенческого аудитория получить,student_union_room,student_union_room,0.9989976681814918,True,False,False,5
+как получить аудитория встреча объединения студенческого,student_union_room,student_union_room,0.9994253755408979,True,False,False,6
+получить зал,student_union_event_room,student_union_event_room,0.9993692893997265,True,False,False,2
+зал цввр как получить,student_union_event_room,student_union_event_room,0.9937647178550679,True,False,False,4
+зал большой как взять,student_union_event_room,student_union_event_room,0.9999748465879944,True,False,False,4
+цввр оборудование брать,student_union_equipment,student_union_equipment,0.9899429081749894,True,False,False,3
+получить оборудование для проведения мероприятий центр по внеучебной и воспитательной работе,student_union_equipment,student_union_equipment,0.9997749458063857,True,False,False,11
+центр по внеучебной и воспитательной работе оборудование для проведения мероприятий студенческого объединения получить,student_union_equipment,student_union_equipment,0.9999097795773755,True,False,False,13
+оформлять печать символики,student_union_print,student_union_print,0.9994863618154176,True,False,False,3
+я бы хотел сделать печать символики для студенческого объединения,student_union_print,student_union_print,0.9970765974851882,True,False,False,9
+нам нужно сделать печать символики для клуба,student_union_print,student_union_print,0.9999924768919161,True,False,False,7
+сформировать со,student_union_create,student_union_create,0.9994095603300664,True,False,False,2
+зарегистрировать отряд студенческий,student_union_create,student_union_create,0.9954492862907109,True,False,False,3
+осуществить студорганизация,student_union_create,student_union_create,0.9695400193698681,True,False,False,2
+отряд студенческий осуществить,student_union_create,student_union_create,0.968407128657734,True,False,False,3
+создать объединение студенческий нгу,student_union_create,student_union_create,0.984590540525895,True,False,False,4
+кружок регистрировать,student_union_create,student_union_create,0.9992877661209647,True,False,False,2
+со создать,student_union_create,student_union_create,0.9993125062157764,True,False,False,2
+сформировать организацию студенческую,student_union_create,student_union_create,0.9924543805231666,True,False,False,3
+zoom конфу заказать,student_union_zoom,student_union_zoom,1.0,True,False,False,3
+как получить zoom конференция,student_union_zoom,student_union_zoom,1.0,True,False,False,4
+zoom встреча брать,student_union_zoom,student_union_zoom,1.0,True,False,False,3
+сеанс zoom заказать,student_union_zoom,student_union_zoom,1.0,True,False,False,3
+где есть центр по внеучебной и воспитательной работе,cvvr_define,cvvr_define,0.9994732037346741,True,False,False,8
+расположен где центр по внеучебной и воспитательной работе,cvvr_define,cvvr_define,0.9998109600812529,True,True,False,8
+расположен где клуб студенческий психологический,studentpsychhelp_define,studentpsychhelp_define,0.9998825166928332,True,True,False,5
+поддержка психологическая где тут находится,studentpsychhelp_define,studentpsychhelp_define,0.9989814534976579,True,False,False,5
+спк находится,studentpsychhelp_define,studentpsychhelp_define,0.9999327121050929,True,False,False,2
+спк где есть,studentpsychhelp_define,studentpsychhelp_define,0.9999831234658083,True,False,False,3
+получить клуб студенческий психологический,studentpsychhelp_define,studentpsychhelp_define,0.9998796415173178,True,False,False,4
+спк расположен где,studentpsychhelp_define,studentpsychhelp_define,0.9999799750929791,True,True,False,3
+расположен где фотоклуб,photoclub_define,photoclub_define,0.99998354054427,True,True,False,3
+сообщество фотографов находится,photoclub_define,photoclub_define,0.9999872728485972,True,False,False,3
+расположен где призывной пункт,loc_commissariat,loc_commissariat,0.9997883531147609,True,True,False,4
+призывной пункт расположен где,loc_commissariat,loc_commissariat,0.9998363305831767,True,False,False,4
+распологается где военкомат,loc_commissariat,loc_commissariat,0.9891939665012116,True,False,False,3
+призывной пункт расположен где,loc_commissariat,loc_commissariat,0.9998363305831767,True,False,False,4
+военкомат как пройти,loc_commissariat,loc_commissariat,0.9947255974301208,True,False,False,3
+где тут находится пропуск в общежитие для родителя,dorm_guests,dorm_guests,0.9999285893123578,True,False,False,8
+в общагу гость впустить,dorm_guests,dorm_guests,0.9892867447464392,True,False,False,4
+в общагу родственики провести,dorm_guests,dorm_guests,0.9996680909123568,True,False,False,4
+находится пропуск гостей в общежитие,dorm_guests,dorm_guests,1.0,True,False,False,5
+провести родственики в общагу,dorm_guests,dorm_guests,0.9997352444820471,True,False,False,4
+общежитие человек приглашенный провести,dorm_guests,dorm_guests,0.9989003493044821,True,False,False,4
+где есть пропуск в общежитие для родителя,dorm_guests,dorm_guests,0.9997914867101922,True,False,False,7
+разрешение на вход гостей в общежитие брать,dorm_guests,dorm_guests,1.0,True,False,False,7
+разрешение на вход гостей в общежитие где тут находится,dorm_guests,dorm_guests,1.0,True,False,False,9
+в общагу кошка расположен где,dorm_pets,dorm_pets,0.995797697348607,True,False,False,5
+общежитие кошка иметь,dorm_pets,dorm_pets,0.9976890385615836,True,False,False,3
+кошка в общагу,dorm_pets,dorm_pets,0.9998407788661402,True,False,False,3
+собака в общагу это норм?,dorm_pets,dorm_pets,0.9994780407940895,True,False,False,5
+общежитие питомец можно нет?,dorm_pets,dorm_pets,0.9882017144519815,True,False,False,4
+содержать питомеца в общаге разрешено?,dorm_pets,dorm_pets,0.9988308118871406,True,False,False,5
+хор распологается где,student_union_chorus,student_union_chorus,0.9976601143352001,True,False,False,3
+хочу знать графика военного стола нгу пожалуйста,sched_nsu_commisariat_office,sched_nsu_commisariat_office,0.9999318426464183,True,False,False,7
+какой там график военного стола универа плиз,sched_nsu_commisariat_office,sched_nsu_commisariat_office,0.9999794839123624,True,False,False,7
+что нибудь насчет график военного стола универа пожалуйста,sched_nsu_commisariat_office,sched_nsu_commisariat_office,0.9999877384150416,True,False,False,8
+где есть график работы военного стола,sched_nsu_commisariat_office,sched_nsu_commisariat_office,0.9982342352718855,True,False,False,6
+имя ректора нгу где есть,name_rector,name_rector,0.9996636984726983,True,False,False,5
+находится имя ректора нгу,name_rector,name_rector,0.9996762638924104,True,False,False,4
+список приказов распологается где,list_orders,list_orders,0.9985173785001544,True,False,False,4
+смотреть список приказов,list_orders,list_orders,0.9990170683731606,True,False,False,3
+канцелярия закупаться,loc_stationery,loc_stationery,0.9998345471138256,True,False,False,2
+канцелярия покупать,loc_stationery,loc_stationery,0.9999899925110515,True,False,False,2
+тетрадь закупаться,loc_stationery,loc_stationery,0.9994283526587289,True,False,False,2
+находится аудитория в корпусах учебных нгу,campus_map,campus_map,0.9974977596799802,True,False,False,6
+аудитория где есть,campus_map,campus_map,0.9999059924662779,True,False,False,3
+скинуть карта нгу,campus_map,campus_map,0.9896070063576694,True,False,False,3
+кабинет распологается где,campus_map,campus_map,0.8843587198557455,True,False,False,3
+карта нгу предоставить,campus_map,campus_map,0.9976454225941315,True,False,False,3
+дать карта корпусов,campus_map,campus_map,0.9994753540986901,True,False,False,3
+как пройти аудитория в корпусах учебных нгу,campus_map,campus_map,0.9201330310442,True,False,False,7
+план корпусов расположен где,campus_map,campus_map,0.999114839134529,True,True,False,4
+кабинет кафедры обнаружить,campus_map,campus_map,0.9839473271155916,True,False,False,3
+находится аудитория,campus_map,campus_map,0.9995675936252979,True,False,False,2
+распологается где аудитория в корпусах учебных нгу,campus_map,campus_map,0.9962064068357765,True,False,False,7
+аудитория в корпусах учебных нгу,campus_map,campus_map,0.9901186309244951,True,False,False,5
+где погулять в академе,loc_walk,loc_walk,0.9970254282378554,True,False,False,4
+где что нибудь гулять,loc_walk,loc_walk,0.9998691555051384,True,False,False,4
+где погулять,loc_walk,loc_walk,0.9996160408866265,True,False,False,2
+в чем смысл твоего существования?,smalltalk_skills,smalltalk_skills,0.9716734091552465,True,False,False,5
+ты что нибудь умеешь,smalltalk_skills,smalltalk_skills,0.9986800035779553,True,False,False,4
+что именно можешь делать пожалуйста,smalltalk_skills,smalltalk_skills,0.9523852592317087,True,False,False,5
+привет мир,smalltalk_greetings,smalltalk_greetings,0.9734920273748131,True,False,False,2
+хэллоу,smalltalk_greetings,smalltalk_greetings,0.633330033357444,True,False,False,1
+"привет, буду рад пообщаться",smalltalk_greetings,smalltalk_greetings,0.8069212734846215,True,False,False,4
+привет,smalltalk_greetings,smalltalk_greetings,0.9970588198515127,True,True,False,1
+доброе утро,smalltalk_greetings,smalltalk_greetings,0.9999503095453474,True,True,False,2
+завтра ожидаются погода без существенных осадков?,weather,weather,0.9998339303807802,True,False,False,6
+послезавтра пасмурно?,weather,weather,0.999781026628714,True,False,False,2
+какая погода в новосибирске,weather,weather,1.0,True,False,False,4
+где есть погода,weather,weather,0.9998035712799347,True,False,False,3
+градус распологается где,weather,weather,0.9971901958370616,True,False,False,3
+температура расположен где,weather,weather,0.9999167461536544,True,True,False,3
+штудировать студент ммф сколько,stat_numb_of_students,stat_numb_of_students,0.9990828623481134,True,False,False,4
+как много студентов фф,stat_numb_of_students,stat_numb_of_students,1.0,True,False,False,4
+сколько студентов фен учиться,stat_numb_of_students,stat_numb_of_students,1.0,True,False,False,4
+находится студент ггф сколько,stat_numb_of_students,stat_numb_of_students,1.0,True,False,False,4
+сколько студентов фит где есть,stat_numb_of_students,stat_numb_of_students,1.0,True,False,False,5
+готовиться студент эф сколько,stat_numb_of_students,stat_numb_of_students,0.9991895891457091,True,False,False,4
+сколько студентов фен,stat_numb_of_students,stat_numb_of_students,1.0,True,True,False,3
+сколько студентов фф где тут находится,stat_numb_of_students,stat_numb_of_students,1.0,True,False,False,6
+осваивать студент эф сколько,stat_numb_of_students,stat_numb_of_students,0.99850019615365,True,False,False,4
+сколько студентов распологается где,stat_numb_of_students,stat_numb_of_students,0.9995488002063126,True,False,False,4
+сколько студентов учиться,stat_numb_of_students,stat_numb_of_students,0.9995240601833398,True,False,False,3
+где тут находится студент ггф сколько,stat_numb_of_students,stat_numb_of_students,1.0,True,False,False,6
+сколько студентов фен где тут находится,stat_numb_of_students,stat_numb_of_students,1.0,True,False,False,6
+расположен где студент фф сколько,stat_numb_of_students,stat_numb_of_students,1.0,True,True,False,5
+перенимать студент фен сколько,stat_numb_of_students,stat_numb_of_students,1.0,True,False,False,4
+какое количество преподовподскажи,stat_numb_of_academics,stat_numb_of_academics,0.9935232070458727,True,False,False,3
+какое количество лекторов и семинаристов в нгу,stat_numb_of_academics,stat_numb_of_academics,0.9999388089986037,True,False,False,7
+перенимать лектор сколько,stat_numb_of_academics,stat_numb_of_academics,0.9732249211526119,True,False,False,3
+заниматься преподаватель сколько,stat_numb_of_academics,stat_numb_of_academics,0.9810899340967735,True,False,False,3
+мне нужно знать про выходные длинные подскажи,holidays_def,holidays_def,0.9999269135201033,True,False,False,7
+в какие дни выходные длинные подскажи,holidays_def,holidays_def,0.9997693142096633,True,False,False,6
+существовуют тут каникулы,holidays_def,holidays_def,0.9955201300724218,True,False,False,3
+как оплатить нсунет через сайт,pay_nsunet_online,pay_nsunet_online,0.9977318328736992,True,False,False,5
+где заплатить безналом интернет,pay_nsunet_online,pay_nsunet_online,0.9984331299085022,True,False,False,4
+как оплатить онлайн за сеть интернет,pay_nsunet_online,pay_nsunet_online,0.9987414811461287,True,False,False,6
+как оплатить онлайн за инет,pay_nsunet_online,pay_nsunet_online,0.9994913847421489,True,False,False,5
+я хочу есть,loc_eat,loc_eat,0.6776424774993638,True,False,False,3
+книгу что делать если потерял что делать,library_books,library_books,0.9951189333846554,True,False,False,7
+когда проходят зачет,exam_define,exam_define,0.9945610398064415,True,False,False,3
+аттестация что такое помоги,exam_define,exam_define,0.8813476724599598,True,False,False,4
+что брать с собой в общаге,dorm_living,dorm_living,0.9997588433137038,True,False,False,6
+какие вещи маст хэв для общежития скажешь нет,dorm_living,dorm_living,0.9877508079295049,True,False,False,8
+какие вещи обычно берут комнату общаги,dorm_living,dorm_living,0.9994901323596921,True,False,False,6
+я хочу знать насчет того какие вещи нужно брать шестого общежития спасибо,dorm_living,dorm_living,0.9995066446224956,True,False,False,12
+геолокация пожалуйста,location_general,location_general,0.9724955510048789,True,False,False,2
+здесь есть университетские объединение,trade_union_general,studentorgs_define,0.9747457488238173,False,False,False,4
+хочу эфффективно учиться,advice_learning,advice_learning,0.9038472472245025,True,False,False,3
+как мне эффективно учиться,advice_learning,advice_learning,0.9994984958989672,True,False,False,4
+ну что как дела,smalltalk_talk,smalltalk_talk,0.8782142342116095,True,False,False,4
+че как что ты любишь,smalltalk_talk,smalltalk_talk,0.9735928724484186,True,False,False,5
+в каком году нгу был основан,nsu_foundation_date,nsu_foundation_date,0.9993113863683901,True,False,False,6
+где покупать кружка нгу,nsu_merch,nsu_merch,0.9995013551800432,True,False,False,4
+где можно взять мерч от нгу,nsu_merch,nsu_merch,0.9998293304032656,True,False,False,6
+где магазинв котором можно купить сувениры нгу,nsu_merch,nsu_merch,0.9986340584325923,True,False,False,7
+где покупать фирменный мерч,nsu_merch,nsu_merch,0.9999965598428894,True,False,False,4
+как пройти магазин?,loc_shop,loc_shop,0.990761752042462,True,False,False,3
+магаз раскопать),loc_shop,loc_shop,0.7206330987158285,True,False,False,2
+неважно покупать?,loc_shop,loc_shop,0.9943656106517967,True,False,False,2
+расположен где магазин),loc_shop,loc_shop,0.9996665706109897,True,True,False,3
+товар приобретать!,loc_shop,loc_shop,0.9962636076630403,True,False,False,2
+покупать что нибудь),loc_shop,loc_shop,0.9997606192153566,True,False,False,3
+неважно покупать),loc_shop,loc_shop,0.9992080667945968,True,False,False,2
+магаз разыскать!,loc_shop,loc_shop,0.974856452765456,True,False,False,2
+приобретать неважно?,loc_shop,loc_shop,0.9949313580246677,True,False,False,2
+отыскать продуктовый.,loc_shop,loc_shop,0.9984824077032634,True,False,False,2
+покупать.,loc_shop,loc_shop,1.0,True,False,False,1
+магазин как пройти.,loc_shop,loc_shop,0.9846557868276448,True,False,False,3
+магазин найти),loc_shop,loc_shop,1.0,True,False,False,2
+столовка отыскать.,loc_eat,loc_eat,0.40726042728285067,True,False,False,2
+расположен где точка питания?,loc_eat,loc_eat,0.996671793054857,True,False,False,4
+где кафетерий находится.,loc_eat,loc_eat,0.9943538525705596,True,False,False,3
+распологается где столовая.,loc_eat,loc_eat,0.9327258903438239,True,False,False,3
+находится институт математики ран),loc_sobolev_institute,loc_sobolev_institute,0.9997866718290016,True,False,False,4
+институт математики находится?,loc_sobolev_institute,loc_sobolev_institute,0.9885515820240864,True,True,False,3
+институт соболева обнаружить.,loc_sobolev_institute,loc_sobolev_institute,0.996290893657672,True,False,False,3
+разыскать институт математики ран?,loc_sobolev_institute,loc_sobolev_institute,0.9982011902435731,True,False,False,4
+где есть институт математики ран),loc_sobolev_institute,loc_sobolev_institute,1.0,True,False,False,5
+институт соболева обнаружить!,loc_sobolev_institute,loc_sobolev_institute,0.9997863578043795,True,False,False,3
+распологается где центр математический),math_center_def,math_center_def,0.9338442441180804,True,False,False,4
+центр математический расположен где),math_center_def,math_center_def,0.9729610825173454,True,False,False,4
+стоимость интернета расположен где),nsunet_cost,nsunet_cost,1.0,True,False,False,4
+подключить wifi комната в общежитии.,nsunet,nsunet,0.9803693417827479,True,False,False,5
+общаг интернет подключить),nsunet,nsunet,0.9957733952438581,True,False,False,3
+интернет в общежитии подключить),nsunet,nsunet,0.9695762200325505,True,False,False,4
+становиться абонентнсунет.,nsunet,nsunet,0.9627492890284389,True,False,False,2
+nsunet вступить),nsunet,nsunet,0.7401161955982262,True,False,False,2
+комната в общежитии wifi вступить!,nsunet,nsunet,0.9540433185056413,True,False,False,5
+распологается где военка),officertraining_def,officertraining_def,0.9915072644510873,True,False,False,3
+где совершается оплата койко место где это сделать!,pay_offline_dorm,pay_offline_dorm,0.9987418161484032,True,False,False,8
+хочу заплатить за проживание в общежитии 7 пожалуйста?,pay_offline_dorm,pay_offline_dorm,0.9970101956791516,True,False,False,8
+платить общага не выходя из дома),pay_online_dorm,pay_online_dorm,0.9905940440750266,True,False,False,6
+заплатить онлайн за проживание?,pay_online_dorm,pay_online_dorm,0.9986188826474168,True,False,False,4
+вайфай в общежитии обходиться?,nsunet_cost,nsunet_cost,0.9071246927215637,True,False,False,4
+обходиться интернет в общежитии.,nsunet_cost,nsunet,0.5045796043534626,False,False,False,4
+цена интернета?,nsunet_cost,nsunet_cost,1.0,True,False,False,2
+стоимость интернета находится?,nsunet_cost,nsunet_cost,1.0,True,False,False,3
+распологается где цена повторного курса?,price_recourse,price_recourse,1.0,True,False,False,5
+узнать стоимость повторного курса?,price_recourse,price_recourse,1.0,True,False,False,4
+узнать цена повторного курса?,price_recourse,price_recourse,1.0,True,False,False,4
+стоимость обучения расположен где),tuition_fee,tuition_fee,1.0,True,False,False,4
+находится цена обучения!,tuition_fee,tuition_fee,0.9858532987226108,True,False,False,3
+стоимость обучения.,tuition_fee,tuition_fee,1.0,True,False,False,2
+как можно посидеть позаниматься после пар а?,advice_okno,advice_okno,1.0,True,False,False,7
+перерыв между парами ждать!,advice_okno,advice_okno,0.9989378849631797,True,False,False,4
+как проверить расписание,sched_general,sched_general,0.9310924211064714,True,False,False,3
+как найти расписание семинаров,sched_general,sched_general,0.9749192797584451,True,False,False,4
+какое расписание.,sched_general,sched_general,0.99047905250109,True,False,False,2
+узнать расписание звонков!,sched_rings,sched_rings,0.9680672272849693,True,False,False,3
+суббота расписание 226331 группы!,sched_for_group_day,sched_for_group_day,0.9814368571262888,True,False,False,4
+без пропуск общаг ехать.,dorm_enter_without_pass,dorm_enter_without_pass,0.6143244953936469,True,False,False,4
+пройти корпус без пропуск?,enter_university_without_pass,enter_university_without_pass,0.999439854250352,True,False,False,4
+попасть университет без пропуск?,enter_university_without_pass,enter_university_without_pass,1.0,True,False,False,4
+без пропуск университет идти?,enter_university_without_pass,enter_university_without_pass,1.0,True,False,False,4
+доехать здание без пропуск.,enter_university_without_pass,enter_university_without_pass,0.9178650201964494,True,False,False,4
+без пропуск здание идти.,enter_university_without_pass,enter_university_without_pass,0.8858576700241295,True,False,False,4
+без пропуск здание доехать.,enter_university_without_pass,enter_university_without_pass,0.8760680253938149,True,False,False,4
+идти университет без пропуск),enter_university_without_pass,enter_university_without_pass,0.9867351965572209,True,False,False,4
+получать разрешение на внос оборудования?,student_union_equipment,student_union_equipment,1.0,True,False,False,5
+разрешение на вход для гостей мероприятия оформить?,student_union_event_guests,student_union_event_guests,1.0,True,False,False,7
+вход для гостей мероприятия взять.,student_union_event_guests,student_union_event_guests,1.0,True,False,False,5
+разрешение на вход для гостей мероприятия заказать.,student_union_event_guests,student_union_event_guests,1.0,True,False,False,7
+находится пропуск для гостей мероприятия!,student_union_event_guests,student_union_event_guests,1.0,True,False,False,5
+пропуск для гостей мероприятия получать!,student_union_event_guests,student_union_event_guests,0.9947094760543304,True,False,False,5
+получаться разрешение на вход для гостей мероприятия!,student_union_event_guests,student_union_event_guests,0.9985772474245554,True,False,False,7
+кабинет студента как пройти),site_student_cab,site_student_cab,0.9680157935222587,True,False,False,4
+обнаружить кабинет студента!,site_student_cab,site_student_cab,0.9983340787965419,True,False,False,3
+кабинет личный как пройти?,site_student_cab,site_student_cab,0.9923654019560093,True,False,False,4
+личный кабинет студента!,site_student_cab,site_student_cab,0.9898002252939179,True,False,False,3
+личный кабинет студента где есть!,site_student_cab,site_student_cab,1.0,True,False,False,5
+обнаружить сайт библиотеки),site_library,site_library,0.9640634706738004,True,False,False,3
+сайт библиотеки),site_library,site_library,0.9822113604855749,True,False,False,2
+распологается где сайт нгу.,site_nsu,site_nsu,1.0,True,False,False,4
+сайт нгу где есть.,site_nsu,site_nsu,1.0,True,False,False,4
+стоять сайт нгу вуз),site_nsu,site_nsu,0.9549372537333173,True,False,False,4
+дискаунт на обучение.,pay_educ_discount,pay_educ_discount,0.9322596069699112,True,False,False,3
+место бюджетный расположен где.,status_free,status_free,1.0,True,False,False,4
+распологается где бюджет),status_free,status_free,0.979190826198586,True,False,False,3
+обучение на бюджете где есть!,status_free,status_free,0.986428054339898,True,False,False,5
+место бюджетный распологается где.,status_free,status_free,1.0,True,False,False,4
+wifi в университете присоединить),wifi,wifi,1.0,True,False,False,4
+сеть университетский получаться.,wifi,wifi,0.9980149370350045,True,False,False,3
+находится сеть университетский.,wifi,wifi,1.0,True,False,False,3
+wifi университета брать.,wifi,wifi,0.9985467234674508,True,False,False,3
+сеть университетский получить?,wifi,wifi,1.0,True,False,False,3
+вуз интернет вступить),wifi,wifi,0.9975890266177616,True,False,False,3
+wifi в университете взять?,wifi,wifi,1.0,True,False,False,4
+вайфай в университете получить.,wifi,wifi,0.9969603125763926,True,False,False,4
+расположен где wifi в университете!,wifi,wifi,1.0,True,False,False,5
+расположен где сеть университетский?,wifi,wifi,0.999986209972626,True,False,False,4
+брать интернет в университете?,wifi,wifi,1.0,True,False,False,4
+wifi в университете получать),wifi,wifi,1.0,True,False,False,4
+сеть университетский распологается где),wifi,wifi,0.9998534461983998,True,False,False,4
+где есть wifi университета!,wifi,wifi,1.0,True,False,False,4
+находится вайфай университета!,wifi,wifi,1.0,True,False,False,3
+находится стипендия повышенная!,highscholarship,highscholarship,1.0,True,False,False,3
+оформление пгас хотеть.,highscholarship,highscholarship,1.0,True,False,False,3
+заказать повышенная государственная академическая стипендия),highscholarship,highscholarship,0.9136050375727663,True,False,False,5
+находится стипендия повышенная!,highscholarship,highscholarship,1.0,True,False,False,3
+повышенная государственная академическая стипендия находится.,highscholarship,highscholarship,0.9857198580184776,True,False,False,5
+социалка находится.,socscholarship,socscholarship,0.9921159123548875,True,False,False,2
+оформить соцстипендия),socscholarship,socscholarship,0.9978680294076404,True,False,False,2
+соцстипендия получаться?,socscholarship,socscholarship,0.9706291749471818,True,False,False,2
+находится социалка),socscholarship,socscholarship,0.9992693951939018,True,False,False,2
+расписание сессии стоять.,sched_exam,sched_exam,0.8940103787128436,True,False,False,3
+когда экз находится),sched_exam,sched_exam,0.9991333513659177,True,False,False,3
+находится расписание сессии),sched_exam,sched_exam,0.9935599787432811,True,False,False,3
+время экзам расположен где?,sched_exam,sched_exam,0.999990179134073,True,False,False,4
+расположен где экзамен когда?,sched_exam,sched_exam,0.9988685665083767,True,False,False,4
+математический расположен где!,loc_dean_mmf,loc_dean_mmf,0.8894111974089222,True,False,False,3
+распологается где математический),loc_dean_mmf,loc_dean_mmf,0.9347409878834991,True,False,False,3
+деканат механико математического факультета как пройти?,loc_dean_mmf,loc_dean_mmf,0.9928979464378026,True,False,False,6
+деканат мехмата находится.,loc_dean_mmf,loc_dean_mmf,0.99985087753292,True,True,False,3
+ммф),loc_dean_mmf,loc_dean_mmf,0.9995042389974076,True,False,False,1
+факультет математико механический находится.,loc_dean_mmf,loc_dean_mmf,0.9915294951022149,True,False,False,4
+математический!,loc_dean_mmf,loc_dean_mmf,0.8186327772554878,True,False,False,1
+привет расскажи о себе плиз!,smalltalk_name,smalltalk_name,0.9832956687338772,True,False,False,5
+привет кто ты плз.,smalltalk_name,smalltalk_name,0.9877627564323757,True,False,False,4
+обнаружить офис пропусков.,loc_pass_office,loc_pass_office,1.0,True,False,False,3
+найти бюро пропусков!,loc_pass_office,loc_pass_office,1.0,True,False,False,3
+обнаружить офис пропусков),loc_pass_office,loc_pass_office,1.0,True,False,False,3
+бюро пропусков расположен где?,loc_pass_office,loc_pass_office,1.0,True,True,False,4
+раскопать офис пропусков.,loc_pass_office,loc_pass_office,0.9926500870443438,True,False,False,3
+расположен где офис пропусков.,loc_pass_office,loc_pass_office,1.0,True,False,False,4
+офис пропусков ехать),loc_pass_office,loc_pass_office,1.0,True,False,False,3
+коворкинг где есть!,loc_coworking,loc_coworking,0.9984132983794364,True,False,False,3
+расположен где атм!,loc_atm,loc_atm,1.0,True,True,False,3
+атм разыскать!,loc_atm,loc_atm,0.9529430258440461,True,False,False,2
+пройти банкомат.,loc_atm,loc_atm,0.9556021951662944,True,False,False,2
+раскопать банкомат!,loc_atm,loc_atm,0.928636587318053,True,False,False,2
+отыскать банкомат.,loc_atm,loc_atm,0.99342380976788,True,False,False,2
+банкомат ехать!,loc_atm,loc_atm,0.9831277631467822,True,False,False,2
+идти банкомат),loc_atm,loc_atm,0.9962855383726205,True,False,False,2
+найти товарищ?,find_friends,find_friends,0.999263021110371,True,False,False,2
+раписание лектора находится.,sched_teacher_how,sched_teacher_how,0.9982686765528008,True,False,False,3
+продуктовый,loc_shop,loc_shop,1.0,True,False,False,1
+где лучшего всего покупать продукты,loc_shop,loc_shop,0.9999498445283393,True,False,False,5
+магазин продуктовый обнаружить,loc_shop,loc_shop,0.9963056528886004,True,False,False,3
+находится институт математики,loc_sobolev_institute,loc_sobolev_institute,0.9779197107322974,True,True,False,3
+институт математики раскопать,loc_sobolev_institute,loc_sobolev_institute,0.7192128776612796,True,False,False,3
+институт соболева отыскать,loc_sobolev_institute,loc_sobolev_institute,0.9998470240272543,True,False,False,3
+институт математики ран как пройти,loc_sobolev_institute,loc_sobolev_institute,0.9818590555945688,True,False,False,5
+где здесь находится матцентр,math_center_def,math_center_def,0.9996737720502139,True,False,False,4
+распологается где матцентр,math_center_def,math_center_def,0.9911156088825894,True,False,False,3
+расположен где центр математический,math_center_def,math_center_def,0.9742662837284513,True,True,False,4
+комната интернет подключиться,nsunet,nsunet,1.0,True,False,False,3
+вступить инет общаг,nsunet,nsunet,0.9984872212663659,True,False,False,3
+заказать справка студента фф,nsunet,conform,0.9441721164683552,False,True,False,4
+комната вайфай подключиться,nsunet,nsunet,0.9907423077365178,True,False,False,3
+присоединить вайфай общежитие,nsunet,nsunet,0.9888190307571899,True,False,False,3
+комната в общежитии инет вступить,nsunet,nsunet,0.9933122287062733,True,False,False,5
+подключить интернет комната в общежитии,nsunet,nsunet,0.9893647493053398,True,False,False,5
+nsunet вступить,nsunet,nsunet,0.9659696395392455,True,False,False,2
+стоять военка,officertraining_def,officertraining_def,0.9994108304038154,True,False,False,2
+кафедра военная находится,officertraining_def,officertraining_def,0.9998212903362196,True,True,False,3
+как мне заплатить проживание в своем общежитии где это сделать,pay_offline_dorm,pay_offline_dorm,0.9890723493943226,True,False,False,10
+я хочу заплатить за общажную комнату,pay_offline_dorm,pay_offline_dorm,0.9942812770476899,True,False,False,6
+как мне оплатить общажную комнату,pay_offline_dorm,pay_offline_dorm,0.9559823432808462,True,False,False,5
+наличка общага оплатить,pay_offline_dorm,pay_offline_dorm,0.9914432200370592,True,False,False,3
+оплатить общежитие онлайн,pay_online_dorm,pay_online_dorm,0.9913415025098982,True,False,False,3
+как мне общежитие оплатить онлайн,pay_online_dorm,pay_online_dorm,0.9760988433770305,True,False,False,5
+оплатить онлайн комнату в общаге,pay_online_dorm,pay_online_dorm,0.919279778277264,True,False,False,5
+обходиться нсунет,nsunet_cost,nsunet_cost,0.9950890319544322,True,False,False,2
+нсунет стоять,nsunet_cost,nsunet_cost,0.9936874105086008,True,False,False,2
+узнать стоимость интернета,nsunet_cost,nsunet_cost,1.0,True,False,False,3
+где есть стоимость интернета,nsunet_cost,nsunet_cost,1.0,True,False,False,4
+стоимость повторного курса узнать,price_recourse,price_recourse,1.0,True,False,False,4
+узнать цена повторного курса,price_recourse,price_recourse,1.0,True,False,False,4
+стоимость образования,tuition_fee,tuition_fee,1.0,True,False,False,2
+расположен где цена обучения,tuition_fee,tuition_fee,0.99733701956208,True,True,False,4
+где есть стоимость обучения,tuition_fee,tuition_fee,1.0,True,False,False,4
+как можно посидеть после занятий,advice_okno,advice_okno,0.9999484853020062,True,False,False,5
+где лучше всего провести окно между занятиями скажи плиз,advice_okno,advice_okno,1.0,True,False,False,9
+как и где тут посидеть между лекциями скажи плиз,advice_okno,advice_okno,0.9999434378133465,True,False,False,9
+перерыв между парами провести,advice_okno,advice_okno,0.9999854791999416,True,False,False,4
+какое расписание пожалуйста,sched_general,sched_general,0.6492830041793506,True,False,False,3
+стоять расписание пар 22298,sched_for_group,sched_for_group,0.8395430606597477,True,False,False,4
+расположен где расписание пар 195219,sched_for_group,sched_for_group,0.8863298109295792,True,False,False,5
+191609 расписание занятий где есть,sched_for_group,sched_for_group,0.6732027699298325,True,False,False,5
+200351 группа расположен где,sched_for_group,sched_for_group,0.9637681881776483,True,False,False,4
+расписание группа 193158,sched_for_group,sched_for_group_day,0.5748393078545675,False,False,False,3
+расписание группы 19924,sched_for_group,sched_for_group,0.5740753904929586,True,False,False,3
+расписание группа 22386 расположен где,sched_for_group,sched_for_group,0.9962375693339015,True,False,False,5
+20821 расположен где,sched_for_group,sched_for_group,0.985178691617757,True,False,False,3
+расписание группа 21591 расположен где,sched_for_group,sched_for_group,0.9832203286428933,True,False,False,5
+находится 22358,sched_for_group,sched_for_group,0.8398582912619901,True,False,False,2
+расписание у 22157 группы распологается где,sched_for_group,sched_for_group,0.9514436655399029,True,False,False,6
+расписание группы 214567 расположен где,sched_for_group,sched_for_group,1.0,True,False,False,5
+расписание группы 211459 распологается где,sched_for_group,sched_for_group,0.9748230631180185,True,False,False,5
+расписание группы 21917 стоять,sched_for_group,sched_for_group,0.9462992228471728,True,False,False,4
+расположен где расписание у группы 22067,sched_for_group,sched_for_group,0.9890063534512132,True,False,False,6
+находится расписание 209211,sched_for_group,sched_for_group,0.7670336263012429,True,False,False,3
+22350 группа,sched_for_group,sched_for_group,0.809010630126775,True,False,False,2
+расписание группы 22532,sched_for_group,sched_for_group,0.6252466166982006,True,False,False,3
+расписание 196821 группы распологается где,sched_for_group,sched_for_group,0.9859746293240209,True,False,False,5
+распологается где расписание у группы 22591,sched_for_group,sched_for_group,0.972738226492299,True,False,False,6
+расписание группы 21710,sched_for_group,sched_for_group,0.6736406562572133,True,False,False,3
+расписание 22348,sched_for_group,sched_for_group,0.8507183704189918,True,False,False,2
+расположен где 20113 группа,sched_for_group,sched_for_group,0.9746076803243291,True,False,False,4
+распологается где расписание группы 21510,sched_for_group,sched_for_group,0.9845028299877574,True,False,False,5
+расписание 205115 группы,sched_for_group,sched_for_group,0.7933118272415267,True,False,False,3
+находится расписание 21905,sched_for_group,sched_for_group_day,0.5817839373116995,False,False,False,3
+находится 20187,sched_for_group,sched_for_group,0.4296256258995109,True,False,False,2
+расположен где 228483 группа,sched_for_group,sched_for_group,0.9758469149370415,True,False,False,4
+где есть расписание звонков,sched_rings,sched_rings,0.9942368926343282,True,False,False,4
+сейчас расписание 22298 группы находится,sched_for_group_day,sched_for_group_day,0.5818836511835362,True,False,False,5
+находится расписание у 194508 группы сб,sched_for_group_day,sched_for_group,0.5672017577945608,False,False,False,6
+вс расписание у группы 22420 находится,sched_for_group_day,sched_for_group_day,0.6444417287249526,True,False,False,6
+суббота расписание 21508,sched_for_group_day,sched_for_group_day,0.8694894373048517,True,False,False,3
+среда расписание 222827 группы,sched_for_group_day,sched_for_group_day,0.8074071413318991,True,False,False,4
+завтра расписание группа 193969 находится,sched_for_group_day,sched_for_group_day,0.7186433512038375,True,False,False,5
+находится расписание 21150 группы вторник,sched_for_group_day,sched_for_group_day,0.8266951541682247,True,False,False,5
+расписание у 196618 группы среда,sched_for_group_day,sched_for_group_day,0.953924694312659,True,False,False,5
+расписание у группы 21488 вторник,sched_for_group_day,sched_for_group_day,0.8928769090036848,True,False,False,5
+суббота расписание у группы 195588,sched_for_group_day,sched_for_group_day,0.8730234993266132,True,False,False,5
+находится расписание у 20994 группы понедельник,sched_for_group_day,sched_for_group_day,0.861514236551288,True,False,False,6
+суббота расписание у группы 22701 находится,sched_for_group_day,sched_for_group_day,0.9037894022051763,True,False,False,6
+сб расписание 22920 находится,sched_for_group_day,sched_for_group,0.5388231510062137,False,False,False,4
+расписание группа 207238 на завтра,sched_for_group_day,sched_for_group_day,0.9511014358108452,True,False,False,5
+расписание группы 20928 суббота,sched_for_group_day,sched_for_group_day,0.9248437211824412,True,False,False,4
+суббота расписание 197404 находится,sched_for_group_day,sched_for_group_day,0.9197313310775441,True,False,False,4
+пт 431862,sched_for_group_day,sched_for_group_day,0.9981909373867938,True,False,False,2
+чт 744387,sched_for_group_day,sched_for_group_day,1.0,True,False,False,2
+вс 967416,sched_for_group_day,sched_for_group_day,1.0,True,False,False,2
+воскресенье 526094,sched_for_group_day,sched_for_group_day,1.0,True,False,False,2
+пн 31425,sched_for_group_day,sched_for_group_day,0.7659659257947661,True,False,False,2
+вс 520409,sched_for_group_day,sched_for_group_day,0.9965901033845855,True,False,False,2
+находится расписание у группы 208665 завтра,sched_for_group_day,sched_for_group_day,0.8416084325307676,True,False,False,6
+завтра 198758 находится,sched_for_group_day,sched_for_group_day,0.8563562003639125,True,False,False,3
+сейчас 21715,sched_for_group_day,sched_for_group_day,0.6581303138761897,True,False,False,2
+вт расписание группы 227469 находится,sched_for_group_day,sched_for_group_day,0.9596356513227573,True,False,False,5
+без пропуск общаг ехать,dorm_enter_without_pass,dorm_enter_without_pass,0.9876571335351981,True,False,False,4
+ехать общаг без пропуск,dorm_enter_without_pass,dorm_enter_without_pass,0.9956255548109849,True,False,False,4
+попасть нгу без пропуск,enter_university_without_pass,enter_university_without_pass,0.9921463972603601,True,False,False,4
+без пропуск университет доехать,enter_university_without_pass,enter_university_without_pass,0.9904648999011298,True,False,False,4
+без пропуск нгу идти,enter_university_without_pass,enter_university_without_pass,0.9434863670543481,True,False,False,4
+без пропуск корпус учебный ехать,enter_university_without_pass,enter_university_without_pass,1.0,True,False,False,5
+разрешение на внос оборудования находится,student_union_equipment,student_union_equipment,1.0,True,True,False,5
+как мне заказать разрешение на внос оборудования,student_union_equipment,student_union_equipment,0.9995837495986138,True,False,False,7
+получить разрешение на вход гостей мероприятия,student_union_event_guests,student_union_event_guests,1.0,True,False,False,6
+вход для гостей мероприятия взять,student_union_event_guests,student_union_event_guests,1.0,True,False,False,5
+пропуск для гостей мероприятия стоять,student_union_event_guests,student_union_event_guests,1.0,True,False,False,5
+стоять пропуск для гостей мероприятия,student_union_event_guests,student_union_event_guests,1.0,True,False,False,5
+оформить разрешение на вход гостей мероприятия,student_union_event_guests,student_union_event_guests,1.0,True,False,False,6
+разрешение на вход для гостей мероприятия брать,student_union_event_guests,student_union_event_guests,1.0,True,False,False,7
+вход для гостей мероприятия получать,student_union_event_guests,student_union_event_guests,1.0,True,False,False,5
+заказать пропуск для гостей мероприятия,student_union_event_guests,student_union_event_guests,1.0,True,False,False,5
+разыскать кабинет личный,site_student_cab,site_student_cab,0.9780046160850884,True,False,False,3
+кабинет студента раскопать,site_student_cab,site_student_cab,0.9788952079299782,True,False,False,3
+найти личный кабинет студента,site_student_cab,site_student_cab,1.0,True,False,False,4
+распологается где кабинет студента,site_student_cab,site_student_cab,0.9959826018772391,True,False,False,4
+кабинет личный,site_student_cab,site_student_cab,1.0,True,False,False,2
+обнаружить сайт библиотеки,site_library,site_library,0.9750486453745001,True,False,False,3
+сайт библиотеки раскопать,site_library,site_library,0.9834349370816253,True,False,False,3
+сайт нгу отыскать,site_nsu,site_nsu,1.0,True,False,False,3
+университет сайт нгу находится,site_nsu,site_nsu,1.0,True,False,False,4
+получить дискаунт на обучение,pay_educ_discount,pay_educ_discount,0.999947255186172,True,False,False,4
+дискаунт на обучение хотеть,pay_educ_discount,pay_educ_discount,0.9997804672280425,True,False,False,4
+уменьшение стоимости обучения получить,pay_educ_discount,pay_educ_discount,1.0,True,False,False,4
+скидка на обучение взять,pay_educ_discount,pay_educ_discount,0.997929983518722,True,False,False,4
+брать уменьшение стоимости обучения,pay_educ_discount,pay_educ_discount,1.0,True,False,False,4
+сокращение стоимости обучения требоваться,pay_educ_discount,pay_educ_discount,1.0,True,False,False,4
+брать дискаунт на обучение,pay_educ_discount,pay_educ_discount,0.9999325435805402,True,False,False,4
+дискаунт на обучение хотелось бы получить,pay_educ_discount,pay_educ_discount,0.999960081252341,True,False,False,6
+уменьшение стоимости обучения распологается где,pay_educ_discount,pay_educ_discount,0.9904960434916722,True,False,False,5
+обучение на бюджете идти,status_free,status_free,1.0,True,False,False,4
+бюджет брать,status_free,status_free,0.9981951513385489,True,False,False,2
+место бюджетный пройти,status_free,status_free,0.9994755515680674,True,False,False,3
+место бюджетный получить,status_free,status_free,1.0,True,False,False,3
+находится бюджет,status_free,status_free,0.9993214021866489,True,True,False,2
+основа бюджетный доехать,status_free,status_free,1.0,True,False,False,3
+бюджет попасть,status_free,status_free,0.9995483362443242,True,False,False,2
+основа бюджетный,status_free,status_free,1.0,True,False,False,2
+место бюджетный получать,status_free,status_free,1.0,True,False,False,3
+ехать основа бюджетный,status_free,status_free,1.0,True,False,False,3
+обучение на бюджете находится,status_free,status_free,0.9994269990452369,True,True,False,4
+обучение бесплатный стоять,status_free,status_free,0.9754210620613906,True,False,False,3
+бюджет стоять,status_free,status_free,0.9986465889950009,True,False,False,2
+где есть wifi университета,wifi,wifi,1.0,True,False,False,4
+сеть университетский расположен где,wifi,wifi,0.9999726112052335,True,False,False,4
+подключить вайфай университет,wifi,wifi,0.9951432792091389,True,False,False,3
+взять интернет в университете,wifi,wifi,1.0,True,False,False,4
+находится стипендия повышенная,highscholarship,highscholarship,1.0,True,True,False,3
+заказать стипендия повышенная,highscholarship,highscholarship,0.9984021859383522,True,False,False,3
+стипендия повышенная стоять,highscholarship,highscholarship,0.9974311685324618,True,False,False,3
+хотеть повышенная государственная академическая стипендия,highscholarship,highscholarship,0.9916777764636503,True,False,False,5
+получать стипендия повышенная,highscholarship,highscholarship,1.0,True,False,False,3
+хотелось бы получить стипендия повышенная,highscholarship,highscholarship,0.9901706290976994,True,False,False,5
+стипендия повышенная платить,highscholarship,highscholarship,1.0,True,False,False,3
+оформление пгас находится,highscholarship,highscholarship,1.0,True,True,False,3
+как мне заказать социалка,socscholarship,socscholarship,0.990596928841729,True,False,False,4
+социалка оформить,socscholarship,socscholarship,0.995685000409106,True,False,False,2
+расположен где соцстипендия,socscholarship,socscholarship,0.9976041794264948,True,True,False,3
+соцстипендия хотеть,socscholarship,socscholarship,0.998132503449366,True,False,False,2
+социалка получаться,socscholarship,socscholarship,0.9894617613259741,True,False,False,2
+соцстипендия расположен где,socscholarship,socscholarship,0.9977955403140044,True,True,False,3
+стипендия социальная оформлять,socscholarship,socscholarship,0.9900782101539976,True,False,False,3
+стипендия социальная где есть,socscholarship,socscholarship,1.0,True,False,False,4
+число экзамен,sched_exam,sched_exam,0.9989852187898508,True,False,False,2
+расписание экзаменов и зачетов расположен где,sched_exam,sched_exam,0.9995221409314317,True,False,False,6
+находится экз когда,sched_exam,sched_exam,0.9998272093338691,True,False,False,3
+распологается где экзам время,sched_exam,sched_exam,0.9993310218070609,True,False,False,4
+получить расписание экзаменов и зачетов,sched_exam,sched_exam,0.9995142300792192,True,False,False,5
+расписание экзаменов и зачетов получаться,sched_exam,sched_exam,0.9995492579111953,True,False,False,5
+проходить экзамен семестровый,sched_exam,sched_exam,0.9983804372814078,True,False,False,3
+расписание экзаменов и зачетов расположен где,sched_exam,sched_exam,0.9995221409314317,True,False,False,6
+матмех расположен где,loc_dean_mmf,loc_dean_mmf,0.9999045850716503,True,True,False,3
+факультет механико математический где есть,loc_dean_mmf,loc_dean_mmf,1.0,True,False,False,5
+деканат ммф раскопать,loc_dean_mmf,loc_dean_mmf,0.9360881141456896,True,False,False,3
+математический расположен где матмех,loc_dean_mmf,loc_dean_mmf,0.9756292106611203,True,False,False,4
+отыскать деканат мехмата,loc_dean_mmf,loc_dean_mmf,0.9989440826208393,True,False,False,3
+находится факультет математико механический,loc_dean_mmf,loc_dean_mmf,0.9988488730464148,True,True,False,4
+как пройти деканат мехмата,loc_dean_mmf,loc_dean_mmf,0.9982521626415972,True,False,False,4
+деканат ммф расположен где,loc_dean_mmf,loc_dean_mmf,0.9918414734099067,True,True,False,4
+как пройти деканат ммф,loc_dean_mmf,loc_dean_mmf,0.9374394261579468,True,False,False,4
+деканат механико математического факультета расположен где,loc_dean_mmf,loc_dean_mmf,0.9962887946812564,True,True,False,6
+расскажи о себе плиз,smalltalk_name,smalltalk_name,0.9559062137104066,True,False,False,4
+скажи кто ты пожалуйста,smalltalk_name,smalltalk_name,0.9805238854186472,True,False,False,4
+у тебя есть имя плиз,smalltalk_name,smalltalk_name,0.9999619187279125,True,False,False,5
+разыскать офис пропусков,loc_pass_office,loc_pass_office,1.0,True,False,False,3
+разыскать бюро пропусков,loc_pass_office,loc_pass_office,1.0,True,False,False,3
+офис пропусков отыскать,loc_pass_office,loc_pass_office,1.0,True,False,False,3
+бюро пропусков находится,loc_pass_office,loc_pass_office,1.0,True,True,False,3
+коворкинг находится коворкинг,loc_coworking,loc_coworking,0.9999229426195176,True,False,False,3
+находится коворкинг,loc_coworking,loc_coworking,0.9999317095292327,True,False,False,2
+банкомат попасть,loc_atm,loc_atm,0.999794087858151,True,False,False,2
+атм пройти,loc_atm,loc_atm,0.9995007555006825,True,False,False,2
+атм идти,loc_atm,loc_atm,1.0,True,False,False,2
+ехать банкомат,loc_atm,loc_atm,0.9995713010536854,True,False,False,2
+разыскать товарищ,find_friends,find_friends,0.980273042795965,True,False,False,2
+отыскать товарищ,find_friends,find_friends,0.9702074699108207,True,False,False,2
+распологается где расписание преподавателя,sched_teacher_how,sched_teacher_how,0.9702656398379007,True,False,False,4
+расписание семинариста где есть,sched_teacher_how,sched_teacher_how,0.9949211708474537,True,False,False,4
+находится расписание преподавателя,sched_teacher_how,sched_teacher_how,0.9966393992494648,True,True,False,3
+распологается где столовка в корпусе старом,loc_cafeteria_old_building,loc_cafeteria_old_building,0.9937127444779816,True,False,False,6
+распологается где столовка корпус старый,loc_cafeteria_old_building,loc_cafeteria_old_building,0.9764104181453331,True,False,False,5
+корпус старый бистро расположен где,loc_cafeteria_old_building,loc_cafeteria_old_building,0.9932944144355601,True,True,False,5
+корпус старый кафетерий находится,loc_cafeteria_old_building,loc_cafeteria_old_building,0.9963682240369806,True,True,False,4
+где есть столовка в корпусе старом,loc_cafeteria_old_building,loc_cafeteria_old_building,0.996969561595485,True,False,False,6
+находится бистро корпус старый,loc_cafeteria_old_building,loc_cafeteria_old_building,0.9933010817284069,True,True,False,4
+столовая в корпусе старом расположен где,loc_cafeteria_old_building,loc_cafeteria_old_building,0.9978864897162694,True,True,False,6
+корпус старый столовка где есть,loc_cafeteria_old_building,loc_cafeteria_old_building,0.9896097980809311,True,False,False,5
+находится кафе корпус старый,loc_cafeteria_old_building,loc_cafeteria_old_building,0.9898718020469373,True,True,False,4
+столовая в корпусе старом находится,loc_cafeteria_old_building,loc_cafeteria_old_building,0.9981769548462341,True,True,False,5
+корпус административный этаж первый ресторан где есть,loc_cafeteria_new_building_1_etage,loc_cafeteria_new_building_1_etage,0.9901743802248205,True,False,False,7
+находится точка питания корпус административный 1 этаж,loc_cafeteria_new_building_1_etage,loc_cafeteria_new_building_1_etage,0.9477218267826514,True,False,False,7
+корпус новый этаж первый столовка расположен где,loc_cafeteria_new_building_1_etage,loc_cafeteria_new_building_1_etage,0.7743557670175886,True,False,False,7
+корпус административный этаж первый столовая найти,loc_cafeteria_new_building_1_etage,loc_cafeteria_new_building_1_etage,0.9722686817229349,True,False,False,6
+корпус главный 1 этаж столовка распологается где,loc_cafeteria_new_building_1_etage,loc_cafeteria_new_building_1_etage,0.9124011364024516,True,False,False,7
+корпус новый 1 этаж столовка где есть,loc_cafeteria_new_building_1_etage,loc_cafeteria_new_building_1_etage,0.8330255268172092,True,False,False,7
+корпус главный 1 этаж кафетерий,loc_cafeteria_new_building_1_etage,loc_cafeteria_new_building_1_etage,0.9650188351801026,True,False,False,5
+распологается где столовая корпус главный 1 этаж,loc_cafeteria_new_building_1_etage,loc_cafeteria_new_building_1_etage,0.8305805488611242,True,False,False,7
+1 этаж кафе в корпусе новом находится,loc_cafeteria_new_building_1_etage,loc_cafeteria_new_building_1_etage,0.7828985458576665,True,False,False,7
+найти кафетерий корпус административный этаж второй,loc_cafeteria_new_building_2_etage,loc_cafeteria_new_building_2_etage,0.9752106669466777,True,False,False,6
+корпус административный этаж второй точка питания находится,loc_cafeteria_new_building_2_etage,loc_cafeteria_new_building_2_etage,0.9429868446006346,True,False,False,7
+распологается где столовая корпус главный этаж второй,loc_cafeteria_new_building_2_etage,loc_cafeteria_new_building_2_etage,0.9794163798388977,True,False,False,7
+находится столовка в корпусе новом 2 этаж,loc_cafeteria_new_building_2_etage,loc_cafeteria_new_building_2_etage,0.8455711965509656,True,False,False,7
+корпус административный 2 этаж столовка отыскать,loc_cafeteria_new_building_2_etage,loc_cafeteria_new_building_2_etage,0.7762141975459965,True,False,False,6
+найти кафе корпус новый 2 этаж,loc_cafeteria_new_building_2_etage,loc_cafeteria_new_building_2_etage,0.881925054346637,True,False,False,6
+корпус новый этаж второй кафе как пройти,loc_cafeteria_new_building_2_etage,loc_cafeteria_new_building_2_etage,0.8895652882590593,True,False,False,7
+корпус административный этаж второй точка питания отыскать,loc_cafeteria_new_building_2_etage,loc_cafeteria_new_building_2_etage,0.9700895063133459,True,False,False,7
+этаж второй поесть в корпусе новом расположен где,loc_cafeteria_new_building_2_etage,loc_cafeteria_new_building_2_etage,0.8434527516381676,True,True,False,8
+корпус административный этаж третий столовка расположен где,loc_cafeteria_new_building_3_etage,loc_cafeteria_new_building_3_etage,0.9807473002846172,True,False,False,7
+отыскать кафе корпус новый этаж третий,loc_cafeteria_new_building_3_etage,loc_cafeteria_new_building_3_etage,0.9413164462104832,True,False,False,6
+расположен где кафетерий корпус административный этаж третий,loc_cafeteria_new_building_3_etage,loc_cafeteria_new_building_3_etage,0.9651753790597459,True,False,False,7
+столовка корпус новый этаж третий,loc_cafeteria_new_building_3_etage,loc_cafeteria_new_building_3_etage,0.9599325802894955,True,False,False,5
+этаж третий поесть в корпусе новом находится,loc_cafeteria_new_building_3_etage,loc_cafeteria_new_building_3_etage,0.924690285975903,True,True,False,7
+корпус главный 3 этаж кафетерий как пройти,loc_cafeteria_new_building_3_etage,loc_cafeteria_new_building_3_etage,0.8374525570199478,True,False,False,7
+корпус главный этаж третий столовая расположен где,loc_cafeteria_new_building_3_etage,loc_cafeteria_new_building_3_etage,0.9971006288921661,True,True,False,7
+отыскать кафетерий корпус новый этаж третий,loc_cafeteria_new_building_3_etage,loc_cafeteria_new_building_3_etage,0.9559481596920877,True,False,False,6
+корпус административный 3 этаж столовая обнаружить,loc_cafeteria_new_building_3_etage,loc_cafeteria_new_building_3_etage,0.9524740885427063,True,False,False,6
+корпус новый этаж четвертый столовая расположен где,loc_cafeteria_new_building_4_etage,loc_cafeteria_new_building_4_etage,1.0,True,False,False,7
+как пройти точка питания корпус главный 4 этаж,loc_cafeteria_new_building_4_etage,loc_cafeteria_new_building_4_etage,0.9302868325056636,True,False,False,8
+корпус административный этаж четвертый столовка корпус новый,loc_cafeteria_new_building_4_etage,loc_cafeteria_new_building_4_etage,0.9822545028583809,True,False,False,7
+обнаружить кафетерий корпус главный 4 этаж,loc_cafeteria_new_building_4_etage,loc_cafeteria_new_building_4_etage,0.9415609978027106,True,False,False,6
+где есть кафе корпус административный 4 этаж,loc_cafeteria_new_building_4_etage,loc_cafeteria_new_building_4_etage,0.8270407461597821,True,False,False,7
+корпус административный 4 этаж кафетерий распологается где,loc_cafeteria_new_building_4_etage,loc_cafeteria_new_building_4_etage,0.8444453208770327,True,False,False,7
+распологается где бистро корпус административный этаж четвертый,loc_cafeteria_new_building_4_etage,loc_cafeteria_new_building_4_etage,0.7081220724150469,True,False,False,7
+корпус новый этаж четвертый точка питания,loc_cafeteria_new_building_4_etage,loc_cafeteria_new_building_4_etage,0.9752011250408735,True,False,False,6
+расположен где поесть в корпусе новом этаж четвертый,loc_cafeteria_new_building_4_etage,loc_cafeteria_new_building_4_etage,0.9242245252073473,True,True,False,8
+стц отыскать,loc_nsu_cafeteria,loc_nsu_cafeteria,0.9507742936923381,True,False,False,2
+расписание занятий яхъяева г.э.,sched_teacher,sched_teacher,1.0,True,False,False,4
+расписание дебренн м,sched_teacher,sched_teacher,0.9796536842588364,True,False,False,3
+как найти панин л.г.,sched_teacher,sched_teacher,0.9779089874400845,True,False,False,4
+расписание преподавателя базайкин я.в.,sched_teacher,sched_teacher,0.9928136368433376,True,False,False,4
+расписание занятий кузнецов и.с.,sched_teacher,sched_teacher,1.0,True,False,False,4
+расписание для доманов о.а.,sched_teacher,sched_teacher,1.0,True,False,False,4
+расписание занятий мищенко е.в.,sched_teacher,sched_teacher,1.0,True,False,False,4
+где сейчас артемкина с.б.,sched_teacher,sched_teacher,1.0,True,False,False,4
+как найти симонова н.б.,sched_teacher,sched_teacher,0.9966538947769692,True,False,False,4
+расписание для коновов а.в.,sched_teacher,sched_teacher,1.0,True,False,False,4
+расписание занятий рудой е.м.,sched_teacher,sched_teacher,1.0,True,False,False,4
+расписание для гуляева л.ф.,sched_teacher,sched_teacher,1.0,True,False,False,4
+расписание ильичев л.в.,sched_teacher,sched_teacher,1.0,True,False,False,3
+расписание осташевская л.а.,sched_teacher,sched_teacher,1.0,True,False,False,3
+расписание занятий карпович в.н.,sched_teacher,sched_teacher,1.0,True,False,False,4
+расписание преподавателя макаренко н.и.,sched_teacher,sched_teacher,0.9923938688251085,True,False,False,4
+расписание преподавателя грибовский а.г.,sched_teacher,sched_teacher,1.0,True,False,False,4
+где сейчас зыкин в.с.,sched_teacher,sched_teacher,1.0,True,False,False,4
+расписание занятий василевский а.н.,sched_teacher,sched_teacher,1.0,True,False,False,4
+где сейчас горяченко е.е.,sched_teacher,sched_teacher,1.0,True,False,False,4
+как найти николаев и.б.,sched_teacher,sched_teacher,0.9999506048575344,True,False,False,4
+расписание преподавателя петрова э.д.,sched_teacher,sched_teacher,0.98727576034215,True,False,False,4
+расписание преподавателя ильичева т.н.,sched_teacher,sched_teacher,0.9940804432413801,True,False,False,4
+где сейчас ахметов в.в.,sched_teacher,sched_teacher,0.9862653187613694,True,False,False,4
+как найти капинос е.в.,sched_teacher,sched_teacher,0.9937391657508698,True,False,False,4
+расписание для яковлева о.е.,sched_teacher,sched_teacher,1.0,True,False,False,4
+где сейчас березин а.ю.,sched_teacher,sched_teacher,1.0,True,False,False,4
+расписание преподавателя проскурин с.г.,sched_teacher,sched_teacher,0.9874308191815908,True,False,False,4
+расписание мажирин ю,sched_teacher,sched_teacher,1.0,True,False,False,3
+как найти яковлева т.и.,sched_teacher,sched_teacher,0.9169517830862535,True,False,False,4
+расписание для буднева л.в.,sched_teacher,sched_teacher,1.0,True,False,False,4
+расписание юспова а.т.,sched_teacher,sched_teacher,1.0,True,False,False,3
+расписание для кудинов о.в.,sched_teacher,sched_teacher,1.0,True,False,False,4
+расписание для черемисина т.п.,sched_teacher,sched_teacher,1.0,True,False,False,4
+где сейчас бажан н.м.,sched_teacher,sched_teacher,0.9996404873345879,True,False,False,4
+как найти касьянова и.р.,sched_teacher,sched_teacher,0.9766879204867773,True,False,False,4
+расписание для галкина л.и.,sched_teacher,sched_teacher,1.0,True,False,False,4
+расписание для ильина т.и.,sched_teacher,sched_teacher,1.0,True,False,False,4
+где сейчас денисов м.ю.,sched_teacher,sched_teacher,0.9768343948956468,True,False,False,4
+расписание занятий юнв.ф.,sched_teacher,sched_teacher,0.9821562913703932,True,False,False,3
+расписание лившиц в.р.,sched_teacher,sched_teacher,1.0,True,False,False,3
+как найти сабельфельд ю,sched_teacher,sched_teacher,0.9806580126813605,True,False,False,4
+расписание преподавателя новопашина д.с.,sched_teacher,sched_teacher,0.9917694378552464,True,False,False,4
+как найти хохряков а.ф.,sched_teacher,sched_teacher,1.0,True,False,False,4
+расписание преподавателя фадеева и.и.,sched_teacher,sched_teacher,0.9965512695000327,True,False,False,4
+расписание преподавателя орлов и.о.,sched_teacher,sched_teacher,0.9489375745038211,True,False,False,4
+расписание для трифонов в.а.,sched_teacher,sched_teacher,1.0,True,False,False,4
+расписание занятий микута и.в.,sched_teacher,sched_teacher,0.9905037958087127,True,False,False,4
+расписание занятий воробьева с.н.,sched_teacher,sched_teacher,1.0,True,False,False,4
+расписание преподавателя костин а.в.,sched_teacher,sched_teacher,1.0,True,False,False,4
+где сейчас батурина н.с.,sched_teacher,sched_teacher,1.0,True,False,False,4
+расписание для богомолова а.с.,sched_teacher,sched_teacher,1.0,True,False,False,4
+расписание герасимов е.ю.,sched_teacher,sched_teacher,1.0,True,False,False,3
+расписание для губарев в.ю.,sched_teacher,sched_teacher,1.0,True,False,False,4
+где сейчас басалаев с.г.,sched_teacher,sched_teacher,1.0,True,False,False,4
+расписание преподавателя яринич л.а.,sched_teacher,sched_teacher,0.9877844085216693,True,False,False,4
+как найти ыскак т.к.,sched_teacher,sched_teacher,0.8873501518342601,True,False,False,4
+расписание занятий шмакова а.с.,sched_teacher,sched_teacher,0.9996990752992818,True,False,False,4
+где сейчас зайцев в.е.,sched_teacher,sched_teacher,1.0,True,False,False,4
+расписание для шубина о.е.,sched_teacher,sched_teacher,1.0,True,False,False,4
+где сейчас самданов д.а.,sched_teacher,sched_teacher,1.0,True,False,False,4
+как найти зайнутдинов с.с.,sched_teacher,sched_teacher,1.0,True,False,False,4
+как найти михайлов и.в.,sched_teacher,sched_teacher,0.9914725503481713,True,False,False,4
+как найти дмитриев а.м.,sched_teacher,sched_teacher,0.9899459543346637,True,False,False,4
+где сейчас агапов с.в.,sched_teacher,sched_teacher,1.0,True,False,False,4
+как найти порываев а.с.,sched_teacher,sched_teacher,1.0,True,False,False,4
+как найти мошкин н.п.,sched_teacher,sched_teacher,1.0,True,False,False,4
+расписание для голышев а.а.,sched_teacher,sched_teacher,1.0,True,False,False,4
+как найти лебедева с.г.,sched_teacher,sched_teacher,1.0,True,False,False,4
+расписание занятий савицкая с.в.,sched_teacher,sched_teacher,0.995805208148308,True,False,False,4
+расписание для постовалов с.н.,sched_teacher,sched_teacher,1.0,True,False,False,4
+как найти истомин м.а.,sched_teacher,sched_teacher,0.7494131259157405,True,False,False,4
+расписание занятий потапов а.с.,sched_teacher,sched_teacher,0.9785994304616256,True,False,False,4
+расписание иванишкин д.с.,sched_teacher,sched_teacher,1.0,True,False,False,3
+когда стипендия ожидать,scholarship_payday,scholarship_payday,0.9836357103285155,True,False,False,3
+когда стипендия платить,scholarship_payday,scholarship_payday,0.9601561956805076,True,False,False,3
+число стипендия переходить,scholarship_payday,scholarship_payday,0.9982317521544779,True,False,False,3
+переводить стипендия число,scholarship_payday,scholarship_payday,0.9989926347353728,True,False,False,3
+расположен где стипуха время,scholarship_payday,scholarship_payday,0.9996090470004929,True,False,False,4
+профсоюз сотрудников вступить,staff_trade_union_enter,staff_trade_union_enter,0.9678609486418573,True,False,False,3
+академотпуск ливать,status_akadem,status_akadem,1.0,True,False,False,2
+получить академ,status_akadem,status_akadem,0.9978415134535094,True,False,False,2
+оформлять академотпуск,status_akadem,status_akadem,0.9933912702990346,True,False,False,2
+свалить отпуск академический,status_akadem,status_akadem,0.9993992528435822,True,False,False,3
+отпуск академический заказать,status_akadem,status_akadem,0.9967428025139246,True,False,False,3
+деканат отчислить,status_kickout,status_kickout,0.9991606640708791,True,False,False,2
+кабинет декана отчислять,status_kickout,status_kickout,0.9992431881776045,True,False,False,3
+администрация отчислить,status_kickout,status_kickout,0.9990389322954096,True,False,False,2
+администрация факультета отчислить,status_kickout,status_kickout,0.9949212014980697,True,False,False,3
+отчисляться мне нужно,status_leave,status_leave,0.5455615463037322,True,False,False,3
+как отчислиться из нгу,status_leave,status_kickout,0.9903988194758114,False,False,False,4
+отчислиться я,status_leave,status_kickout,0.5769566557726725,False,False,False,2
+гас брать,stdscholarship,stdscholarship,0.9987062014691042,True,False,False,2
+гас заказать,stdscholarship,stdscholarship,0.9994765757646809,True,False,False,2
+государственная академическая стипендия,stdscholarship,stdscholarship,0.840420064347558,True,False,False,3
+как взять академическая стипендия,stdscholarship,stdscholarship,0.9785500753466027,True,False,False,4
+оформить гас,stdscholarship,stdscholarship,0.992936879634302,True,False,False,2
+оформлять государственная академическая стипендия,stdscholarship,stdscholarship,0.8879538704649499,True,False,False,4
+подключить союз профессиональный студентов,student_trade_union_enter,student_trade_union_enter,0.9604772686665659,True,False,False,4
+что делать если потерял свой пропуск,lost_card_general,lost_card_general,0.9916676892629229,True,False,False,6
+потерял свой пропуск,lost_card_general,lost_card_general,0.9944479737532936,True,False,False,3
+карта пластиковая утерять,studentcard_lost,studentcard_lost,0.9999833409836699,True,False,False,3
+пропуск цифровой сеять,studentcard_lost,studentcard_lost,0.9994888123161743,True,False,False,3
+объединение студенческий нгу расположен где гдепомоги,studentorgs_define,studentorgs_define,0.9929453327412232,True,False,False,6
+находится студорганизация,studentorgs_define,studentorgs_define,0.9855750682646887,True,False,False,2
+кружок расположен где,studentorgs_define,studentorgs_define,0.999830503899455,True,True,False,3
+студорганизация расположен где,studentorgs_define,studentorgs_define,0.9990651379944724,True,True,False,3
+объединение студенческий нгу где есть,studentorgs_define,studentorgs_define,0.9826050534053232,True,False,False,5
+организация студенческая находится,studentorgs_define,studentorgs_define,0.9856617700918578,True,False,False,3
+отряд студенческий находится,studentorgs_define,studentorgs_define,0.988261044445715,True,False,False,3
+студ организация,studentorgs_define,studentorgs_define,0.5410533409629765,True,False,False,2
+льгота на проезд оформлять,studentpass,studentpass,0.9996381931263105,True,False,False,4
+проездной льготный как мне заказать,studentpass,studentpass,0.998427983411647,True,False,False,5
+как мне заказать проездной льготный,studentpass,studentpass,0.9977535467717975,True,False,False,5
+проездной студенческий оформлять,studentpass,studentpass,0.9916522612584614,True,False,False,3
+ммф научрук,superadviser_find_mmf,superadviser_find_mmf,0.9894528412180605,True,False,False,2
+найти руководитель научный математический,superadviser_find_mmf,superadviser_find_mmf,0.9995404923937884,True,False,False,4
+оформлять справка об успеваемости,transcript,transcript,0.9899435549773667,True,False,False,4
+заказать справка академическая,transcript,transcript,0.8968442485419634,True,False,False,3
+как взять справка о успеваемости,transcript,transcript,0.9987687422390571,True,False,False,5
+оформлять штамп успеваемости,transcript,transcript,0.9998411035641928,True,False,False,3
+трэвел грант где тут находится,travelfinaid_def,travelfinaid_def,0.9909967703378991,True,False,False,5
+расположен где материальная поддержка дороги,travelfinaid_def,travelfinaid_def,0.9904347477986323,True,True,False,5
+финансирование на поездку распологается где,travelfinaid_def,travelfinaid_def,0.9756546310411798,True,False,False,5
+находится трэвел грант,travelfinaid_def,travelfinaid_def,0.9048404924326786,True,False,False,3
+материальная поддержка дороги расположен где,travelfinaid_def,travelfinaid_def,0.9907186225250004,True,True,False,5
+оплата поездки распологается где,travelfinaid_def,travelfinaid_def,0.987600959382704,True,False,False,4
+хотеть финансирование на поездку,travelfinaid_get,travelfinaid_get,0.9102479242336005,True,False,False,4
+как мне заказать финансирование на поездку,travelfinaid_get,travelfinaid_get,0.98413371513478,True,False,False,6
+трэвел грант брать,travelfinaid_get,travelfinaid_get,0.9187284367372767,True,False,False,3
+заказать финансовая поддержка поездки,travelfinaid_get,travelfinaid_get,0.9187331794501733,True,False,False,4
+как мне заказать материальная поддержка дороги,travelfinaid_get,travelfinaid_get,0.9760401309098213,True,False,False,6
+трэвел грант как получить,travelfinaid_get,travelfinaid_get,0.9674229438245242,True,False,False,4
+финансовая поддержка поездки как мне заказать,travelfinaid_get,travelfinaid_get,0.9842878109729143,True,False,False,6
+заказать поддержка на выезд,travelfinaid_get,travelfinaid_get,0.9377256498198632,True,False,False,4
+как получить оплата дороги,travelfinaid_get,travelfinaid_get,0.9727217598731054,True,False,False,4
+как получить финансовая поддержка поездки,travelfinaid_get,travelfinaid_get,0.9682130169541346,True,False,False,5
+ты бесполезный,smalltalk_abuse,smalltalk_abuse,0.9860047536570833,True,False,False,2
+бот совершено глупый,smalltalk_abuse,smalltalk_abuse,0.9999678501827529,True,True,False,3
+робот не очень глупый,smalltalk_abuse,smalltalk_abuse,0.9997573451996046,True,False,False,4

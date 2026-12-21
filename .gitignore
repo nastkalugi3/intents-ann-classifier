@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+# data is downloaded from Kaggle (licence: see dataset page), embeddings/indexes are rebuilt
+data/*.tsv
+data/*.txt
+data/*.zip
+artifacts/
+.env

@@ -1,0 +1,20 @@
+model,rule,selected_on_cv,macro_f1,macro_f1_ci,accuracy,accuracy_ci,accuracy_unseen,macro_f1_unseen,accuracy_clean,macro_f1_clean
+tfidf-char,top1,False,0.9258,[0.905; 0.931],0.9026,[0.881; 0.922],0.9361,0.9464,0.9419,0.9628
+tfidf-char,weighted_k50_T0.1,True,0.9214,[0.902; 0.931],0.923,[0.906; 0.939],0.9622,0.9463,0.9644,0.9605
+rubert-tiny2,top1,False,0.8992,[0.874; 0.912],0.9196,[0.903; 0.937],0.957,0.9188,0.9609,0.9385
+rubert-tiny2,weighted_k50_T0.02,True,0.8984,[0.876; 0.917],0.923,[0.904; 0.939],0.9622,0.9167,0.9656,0.9368
+paraphrase-multilingual-MiniLM-L12-v2,top1,False,0.9263,[0.905; 0.937],0.9298,[0.913; 0.946],0.9674,0.9495,0.9703,0.9658
+paraphrase-multilingual-MiniLM-L12-v2,weighted_k20_T0.01,True,0.9282,[0.907; 0.940],0.9332,[0.916; 0.948],0.9713,0.9516,0.9739,0.9678
+paraphrase-xlm-r-multilingual-v1,top1,False,0.8856,[0.851; 0.897],0.889,[0.866; 0.908],0.9205,0.9017,0.9276,0.923
+paraphrase-xlm-r-multilingual-v1,weighted_k5_T0.02,True,0.89,[0.856; 0.901],0.8958,[0.875; 0.915],0.927,0.908,0.9336,0.9271
+multilingual-e5-base,top1,False,0.9326,[0.919; 0.949],0.9422,[0.926; 0.956],0.9831,0.9593,0.9846,0.973
+multilingual-e5-base,weighted_k50_T0.01,True,0.942,[0.929; 0.952],0.9468,[0.932; 0.959],0.987,0.9679,0.9881,0.9818
+rubert-tiny2,centroid,False,0.8007,[0.757; 0.813],0.7916,[0.764; 0.818],0.8305,0.8211,0.828,0.8356
+rubert-tiny2,logreg (not kNN),False,0.9411,[0.926; 0.952],0.949,[0.934; 0.963],0.9896,0.9656,0.9905,0.9802
+paraphrase-multilingual-MiniLM-L12-v2,centroid,False,0.7147,[0.666; 0.723],0.7214,[0.691; 0.749],0.751,0.7282,0.7521,0.7442
+paraphrase-multilingual-MiniLM-L12-v2,logreg (not kNN),False,0.9277,[0.906; 0.939],0.9366,[0.920; 0.952],0.9778,0.9506,0.9798,0.9679
+paraphrase-xlm-r-multilingual-v1,centroid,False,0.7066,[0.651; 0.714],0.6818,[0.651; 0.712],0.708,0.7204,0.7129,0.7374
+paraphrase-xlm-r-multilingual-v1,logreg (not kNN),False,0.9129,[0.888; 0.927],0.9264,[0.908; 0.943],0.9661,0.9352,0.9692,0.9526
+multilingual-e5-base,centroid,False,0.9044,[0.880; 0.917],0.9026,[0.882; 0.921],0.9452,0.9317,0.9454,0.9446
+multilingual-e5-base,logreg (not kNN),False,0.9431,[0.930; 0.953],0.949,[0.934; 0.962],0.9935,0.9704,0.9941,0.985
+majority,most_frequent,False,0.0011,,0.0838,,0.0965,,,

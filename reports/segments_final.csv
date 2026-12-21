@@ -1,0 +1,9 @@
+,accuracy,n
+seen=False,0.987,767
+seen=True,0.681,116
+defective_class=False,0.988,843
+defective_class=True,0.075,40
+words 1-2,0.986,142
+words 3-4,0.935,496
+words 5-6,0.981,158
+words 7+,0.885,87
