@@ -1,5 +1,7 @@
 # Классификация интентов: BERT-эмбеддинги + ANN-индекс (faiss HNSW)
 
+![What is the user asking about?](docs/cover.png)
+
 Учебное задание (лекция 14): классификатор коротких текстов с большим числом маленьких классов на
 [Russian Intents Dataset (Kaggle)](https://www.kaggle.com/datasets/constantinwerner/qa-intents-dataset-university-domain).
 Вопрос кодируется энкодером из Hugging Face Transformers, векторы обучающих вопросов лежат в
